@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Cristián Zúñiga — Full Stack Developer">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#dc143c" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#5a0012" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".7"/>
+    </radialGradient>
+
+    <!-- Vidrio: dos tonos para que los fragmentos no se vean iguales -->
+    <linearGradient id="glassA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a76" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#dc143c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#4a000e" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="glassB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b0a1e" stop-opacity=".7"/>
+      <stop offset=".6" stop-color="#dc143c" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ff8095" stop-opacity=".45"/>
+    </linearGradient>
+
+    <!-- Reflejo que recorre todos los fragmentos -->
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="320">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".46" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset=".54" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-500 0; 1400 0; 1400 0" keyTimes="0; .55; 1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="nameFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffc2cc"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dc143c" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#dc143c"/>
+      <stop offset=".75" stop-color="#ff4d6d"/>
+      <stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#dc143c" flood-opacity=".75"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="typeClip">
+      <rect x="465" y="244" height="26" width="0">
+        <animate attributeName="width" values="0;0;275;275" keyTimes="0;.15;.55;1" dur="4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <!-- Un lado de fragmentos; el otro es el mismo girado 180° -->
+    <g id="side">
+      <g class="shard d1"><polygon fill="url(#glassA)" points="0,0 150,0 40,110"/><polygon fill="url(#shine)" points="0,0 150,0 40,110"/></g>
+      <g class="shard d2"><polygon fill="url(#glassB)" points="160,6 250,14 190,72"/><polygon fill="url(#shine)" points="160,6 250,14 190,72"/></g>
+      <g class="shard d3"><polygon fill="url(#glassB)" points="0,125 70,96 96,190 10,232"/><polygon fill="url(#shine)" points="0,125 70,96 96,190 10,232"/></g>
+      <g class="shard d4"><polygon fill="url(#glassA)" points="110,112 178,94 150,176"/><polygon fill="url(#shine)" points="110,112 178,94 150,176"/></g>
+      <g class="shard d5"><polygon fill="url(#glassA)" points="0,252 86,240 42,320 0,320"/><polygon fill="url(#shine)" points="0,252 86,240 42,320 0,320"/></g>
+      <g class="shard d1"><polygon fill="url(#glassB)" points="102,216 172,200 192,282 120,302"/><polygon fill="url(#shine)" points="102,216 172,200 192,282 120,302"/></g>
+      <g class="shard d3"><polygon fill="url(#glassA)" points="212,112 250,90 262,142"/><polygon fill="url(#shine)" points="212,112 250,90 262,142"/></g>
+      <g class="shard d2"><polygon fill="url(#glassB)" points="205,232 238,216 244,262"/><polygon fill="url(#shine)" points="205,232 238,216 244,262"/></g>
+      <g class="shard d4"><polygon fill="url(#glassA)" points="276,42 294,30 291,58"/></g>
+      <g class="shard d5"><polygon fill="url(#glassB)" points="266,282 287,270 284,300"/></g>
+      <g class="shard d2"><polygon fill="url(#glassA)" points="300,170 312,160 314,180"/></g>
+      <path class="crack" d="M0,0 L58,44 L92,40 L128,86 L176,94"/>
+      <path class="crack c2" d="M58,44 L70,96 L110,112"/>
+      <path class="crack c3" d="M0,250 L60,226 L102,216 L172,200 L212,112"/>
+      <circle class="spark" cx="196" cy="182" r="1.6"/>
+      <circle class="spark s2" cx="268" cy="196" r="1.2"/>
+      <circle class="spark s3" cx="232" cy="52" r="1.4"/>
+    </g>
+
+    <style>
+      .shard polygon:first-child { stroke: #ffb3c0; stroke-opacity: .5; stroke-width: .8; stroke-linejoin: round; }
+      .shard { transform-box: fill-box; transform-origin: center; animation: drift 9s ease-in-out infinite; }
+      .d2 { animation-duration: 11s; animation-delay: -2s; }
+      .d3 { animation-duration: 8s;  animation-delay: -4s; }
+      .d4 { animation-duration: 12s; animation-delay: -1s; }
+      .d5 { animation-duration: 10s; animation-delay: -6s; }
+      @keyframes drift {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50%      { transform: translate(3px, -4px) rotate(1.6deg); }
+      }
+      .crack { fill: none; stroke: #ff8095; stroke-opacity: .45; stroke-width: 1; stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2.4s ease-out .3s forwards; }
+      .c2 { animation-delay: .9s; }
+      .c3 { animation-delay: 1.3s; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      .spark { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+      .s2 { animation-delay: -1s; }
+      .s3 { animation-delay: -2s; }
+      @keyframes twinkle { 0%, 100% { opacity: .1; } 50% { opacity: 1; } }
+
+      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .fade { opacity: 0; animation: fadeUp .9s ease-out forwards; }
+      .f2 { animation-delay: .35s; }
+      .f3 { animation-delay: .7s; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .rule { stroke-dasharray: 380; stroke-dashoffset: 380; animation: draw 1.4s ease-out .9s forwards; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .shard, .spark, .cursor { animation: none; }
+        .crack, .rule { animation: none; stroke-dashoffset: 0; }
+        .fade { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0a0405"/>
+  <rect width="1200" height="320" fill="url(#bgGlow)"/>
+
+  <use href="#side"/>
+  <use href="#side" transform="rotate(180 600 160)"/>
+
+  <rect width="1200" height="320" fill="url(#vignette)" pointer-events="none"/>
+
+  <text class="mono fade" x="600" y="100" text-anchor="middle" font-size="15" fill="#ff6b81" fill-opacity=".85" letter-spacing="2">~/ragnarsss</text>
+  <text class="sans fade f2" x="600" y="165" text-anchor="middle" font-size="54" font-weight="800" letter-spacing="4" fill="url(#nameFill)" filter="url(#glow)">CRISTIÁN ZÚÑIGA</text>
+  <text class="mono fade f3" x="600" y="205" text-anchor="middle" font-size="16" fill="#e8a0aa" letter-spacing="1.5">full stack · microservices · AI / RAG</text>
+  <line class="rule" x1="410" y1="226" x2="790" y2="226" stroke="url(#rule)" stroke-width="2"/>
+
+  <g clip-path="url(#typeClip)">
+    <text class="mono" x="465" y="262" font-size="15" fill="#ff4d6d" textLength="270" lengthAdjust="spacingAndGlyphs">$ shipping products, not demos</text>
+  </g>
+  <rect class="cursor" x="742" y="249" width="9" height="17" fill="#ff4d6d"/>
+</svg>

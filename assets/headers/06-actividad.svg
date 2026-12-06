@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="06 / Actividad">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a76" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#dc143c" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#4a000e" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="90" y2="64">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0; 1000 0; 1000 0" keyTimes="0; .6; 1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="330" y1="0" x2="840" y2="0">
+      <stop offset="0" stop-color="#dc143c"/>
+      <stop offset=".7" stop-color="#ff4d6d" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .shard { stroke: #ffb3c0; stroke-opacity: .55; stroke-width: .8; transform-box: fill-box; transform-origin: center; animation: drift 8s ease-in-out infinite; }
+      .b { animation-duration: 10s; animation-delay: -3s; }
+      @keyframes drift { 0%, 100% { transform: none; } 50% { transform: translate(2px, -2px) rotate(3deg); } }
+      .title { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; font-weight: 700; opacity: 0; animation: in .8s ease-out .1s forwards; }
+      @keyframes in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+      .rule { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 1.4s ease-out .5s forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .shard { animation: none; }
+        .title { animation: none; opacity: 1; }
+        .rule { animation: none; stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="63" rx="12" fill="#0a0405" stroke="#dc143c" stroke-opacity=".35"/>
+  <polygon class="shard" fill="url(#glass)" points="16,12 46,8 32,42"/>
+  <polygon class="shard b" fill="url(#glass)" points="38,38 58,30 52,54"/>
+  <polygon class="shard b" fill="url(#glass)" points="852,10 882,18 864,42"/>
+  <polygon class="shard" fill="url(#glass)" points="870,44 888,38 884,56"/>
+  <text class="title" x="76" y="40" font-size="22" letter-spacing="2"><tspan fill="#ff4d6d">06</tspan><tspan fill="#8a4a55"> / </tspan><tspan fill="#ffffff">ACTIVIDAD</tspan></text>
+  <line class="rule" x1="330" y1="32" x2="840" y2="32" stroke="url(#rule)" stroke-width="1.5"/>
+  <rect x=".5" y=".5" width="899" height="63" rx="12" fill="url(#shine)"/>
+</svg>
