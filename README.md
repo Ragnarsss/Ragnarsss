@@ -124,40 +124,10 @@ Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
 Sistema web y móvil para planificar tareas, recursos y costos de proyectos de infraestructura.
 
-<p>
-<img alt="Next.js 15" src="https://img.shields.io/badge/Next.js%2015-1a0508?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-1a0508?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
-<img alt="Expo" src="https://img.shields.io/badge/Expo%20·%20expo--router-1a0508?style=flat-square&logo=expo&logoColor=white"/>
-<img alt="NestJS 11" src="https://img.shields.io/badge/NestJS%2011-1a0508?style=flat-square&logo=nestjs&logoColor=E0234E"/>
-<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-1a0508?style=flat-square&logo=rabbitmq&logoColor=FF6600"/>
-<img alt="TypeORM" src="https://img.shields.io/badge/TypeORM-1a0508?style=flat-square&logo=typeorm&logoColor=FE0803"/>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1a0508?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-<img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-1a0508?style=flat-square&logo=docker&logoColor=2496ED"/>
-</p>
+<img src="./assets/arch/sacyr.svg" alt="Arquitectura del proyecto Sacyr: web Next.js y app Expo hacia un API gateway NestJS, RabbitMQ y cuatro microservicios con una base PostgreSQL cada uno, sobre Docker Compose" width="100%"/>
 
 - Cuatro microservicios (usuarios, planificaciones, tareas y recursos) detrás de un API gateway, comunicados por **RabbitMQ**.
 - **Una base PostgreSQL por servicio**, todo orquestado con Docker Compose, más un proyecto de seeding de datos.
-
-<details>
-<summary><b>Arquitectura</b></summary>
-
-```mermaid
-flowchart LR
-  web["Web<br/>Next.js 15 · Tailwind"] -->|REST| gw["API Gateway<br/>NestJS"]
-  mobile["App móvil<br/>Expo · expo-router"] -->|REST| gw
-  gw -->|RabbitMQ| u["ms-users"] & p["ms-planificaciones"] & t["ms-tareas"] & r["ms-resources"]
-  u --> udb[("users_db")]
-  p --> pdb[("planifications_db")]
-  t --> tdb[("tasks_db")]
-  r --> rdb[("resources_db")]
-
-  classDef c fill:#2a0a10,stroke:#dc143c,color:#fff
-  classDef db fill:#1a0508,stroke:#ff4d6d,color:#fff
-  class web,mobile,gw,u,p,t,r c
-  class udb,pdb,tdb,rdb db
-```
-
-</details>
 
 ---
 
@@ -165,44 +135,9 @@ flowchart LR
 
 Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM local.
 
-<p>
-<img alt="C# · .NET" src="https://img.shields.io/badge/C%23%20·%20.NET-1a0508?style=flat-square&logo=dotnet&logoColor=512BD4"/>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1a0508?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-<img alt="Redis" src="https://img.shields.io/badge/Redis-1a0508?style=flat-square&logo=redis&logoColor=FF4438"/>
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-1a0508?style=flat-square&logo=ollama&logoColor=white"/>
-<img alt="Python" src="https://img.shields.io/badge/Python-1a0508?style=flat-square&logo=python&logoColor=3776AB"/>
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1a0508?style=flat-square&logo=fastapi&logoColor=009688"/>
-<img alt="Playwright" src="https://img.shields.io/badge/Playwright-1a0508?style=flat-square&logo=playwright&logoColor=2EAD33"/>
-<img alt="React 19" src="https://img.shields.io/badge/React%2019-1a0508?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1a0508?style=flat-square&logo=vite&logoColor=646CFF"/>
-</p>
+<img src="./assets/arch/austranet.svg" alt="Arquitectura de FundingDocAI: scraper de CORFO, API .NET con PostgreSQL, colas en Redis, worker de descarga y una línea que extrae texto, lo normaliza, pide un JSON a Ollama y lo valida con reintentos, hasta marcar cada documento como procesado, en revisión o fallido" width="100%"/>
 
 - Un scraper descubre convocatorias nuevas y un **worker** las procesa desde una cola: el LLM extrae requisitos y bases y arma un perfil estructurado de cada convocatoria.
-
-<details>
-<summary><b>Arquitectura</b></summary>
-
-```mermaid
-flowchart LR
-  corfo[("Convocatorias CORFO")] --> scraper["FundingDocAI.Scraper<br/>.NET"]
-  scraper -->|documentos nuevos| api["FundingDocAI.Api<br/>.NET"]
-  corfo --> py["fastapi-scraper<br/>FastAPI · Playwright · BS4"]
-  user(["Usuario"]) --> front["Front<br/>React 19 · Vite"] -->|REST| api
-  api --> pg[("PostgreSQL<br/>convocatorias y campos")]
-  api -->|encola| redis[("Redis<br/>cola")]
-  redis --> worker["FundingDocAI.Worker"]
-  worker -->|extracción| ollama["Ollama<br/>LLM local"]
-  worker --> pg
-
-  classDef c fill:#2a0a10,stroke:#dc143c,color:#fff
-  classDef db fill:#1a0508,stroke:#ff4d6d,color:#fff
-  classDef ext fill:#141414,stroke:#888,color:#ddd,stroke-dasharray:4 3
-  class scraper,api,py,front,worker,ollama c
-  class pg,redis db
-  class corfo ext
-```
-
-</details>
 
 ---
 
