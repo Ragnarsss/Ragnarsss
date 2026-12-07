@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 44" width="240" height="44" role="img" aria-label="barber-royce.vercel.app">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a0b15"/>
+      <stop offset="1" stop-color="#14040a"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a0e1b"/>
+      <stop offset="1" stop-color="#22060c"/>
+    </linearGradient>
+    <style>
+      .live { animation: live 1.6s ease-in-out infinite; }
+      @keyframes live { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
+      @media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+    </style>
+  </defs>
+  <rect width="240" height="44" fill="url(#bar)"/>
+  <rect width="240" height="1.5" fill="#ff8095" fill-opacity=".6"/>
+  <rect x="4" y="6" width="232" height="32" rx="5" fill="url(#btn)"/>
+  <path d="M4.5,37.5 V11 a5,5 0 0 1 5,-5 H235.5" fill="none" stroke="#ff8095" stroke-opacity=".7"/>
+  <path d="M235.5,6.5 V33 a5,5 0 0 1 -5,5 H4.5" fill="none" stroke="#000" stroke-opacity=".8"/>
+  <g transform="translate(14 13)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg></g>
+  <text x="42" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#ffd6dc">barber-royce.vercel.app</text>
+  <circle class="live" cx="222" cy="22" r="4" fill="#ff3355"/>
+</svg>

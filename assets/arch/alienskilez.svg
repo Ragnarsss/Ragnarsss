@@ -82,6 +82,9 @@
   <!-- Título -->
   <text class="sans" x="40" y="62" font-size="30" font-weight="800" letter-spacing="4" fill="#fff" filter="url(#glow)">ALIENSKILEZ</text>
   <text class="mono" x="40" y="88" font-size="14" fill="#e8a0aa">web de un productor musical · catálogo vivo de YouTube y Spotify</text>
+  <rect x="330" y="40" width="200" height="28" rx="14" fill="#1a0508" stroke="#ff4d6d" stroke-opacity=".6"/>
+  <circle cx="348" cy="54" r="5" fill="#ff4d6d" filter="url(#glow)"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="362" y="59" font-size="13" fill="#ffd6dc">deotroplaneta.cl</text>
 
   <!-- Marco AWS -->
   <rect x="495" y="130" width="290" height="312" rx="14" fill="none" stroke="#ff9900" stroke-opacity=".45" stroke-dasharray="6 5"/>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="02 / Stack">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfbfc"/>
+      <stop offset=".3" stop-color="#cfd1d6"/>
+      <stop offset=".5" stop-color="#8d9098"/>
+      <stop offset=".56" stop-color="#eeeff2"/>
+      <stop offset="1" stop-color="#6a6d75"/>
+    </linearGradient>
+    <linearGradient id="chromeBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#b9bcc3"/>
+      <stop offset=".55" stop-color="#e6e7ea"/>
+      <stop offset="1" stop-color="#6d7078"/>
+    </linearGradient>
+    <radialGradient id="redGloss" cx="40%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#ff8095"/>
+      <stop offset=".45" stop-color="#dc143c"/>
+      <stop offset="1" stop-color="#5a0012"/>
+    </radialGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a0108"/>
+      <stop offset="1" stop-color="#0c0002"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" fill-opacity=".35"/>
+    </pattern>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="80" y2="64">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0; 1000 0; 1000 0" keyTimes="0; .5; 1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; font-weight: 700; }
+      .led { animation: led 2s ease-in-out infinite; }
+      @keyframes led { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+      .eq { transform-box: fill-box; transform-origin: bottom; animation: eq 1s ease-in-out infinite; }
+      @keyframes eq { 0%, 100% { transform: scaleY(.25); } 50% { transform: scaleY(1); } }
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .led, .eq, .cur { animation: none; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="60" rx="30" fill="#1a0508"/>
+  <rect x="4" y="4" width="892" height="56" rx="28" fill="url(#chrome)"/>
+  <ellipse cx="450" cy="10" rx="400" ry="4" fill="#fff" fill-opacity=".6"/>
+
+  <circle class="led" cx="34" cy="32" r="17" fill="#ff3355" fill-opacity=".35" filter="url(#glow)"/>
+  <circle cx="34" cy="32" r="13" fill="#55585f"/>
+  <circle cx="34" cy="32" r="11" fill="url(#redGloss)"/>
+  <ellipse cx="31" cy="27" rx="6" ry="3.5" fill="#fff" fill-opacity=".5"/>
+
+  <rect x="58" y="11" width="722" height="42" rx="21" fill="#55585f"/>
+  <rect x="60" y="13" width="718" height="38" rx="19" fill="url(#lcd)"/>
+  <text class="t" x="84" y="40" font-size="20" letter-spacing="3" fill="#ff3355" filter="url(#glow)"><tspan fill="#b84a5c">02 / </tspan>STACK<tspan class="cur">_</tspan></text>
+  <g fill="#ff3355">
+    <rect class="eq" x="694" y="22" width="5" height="22" rx="2" style="animation-delay:-.1s"/>
+    <rect class="eq" x="702" y="22" width="5" height="22" rx="2" style="animation-delay:-.6s"/>
+    <rect class="eq" x="710" y="22" width="5" height="22" rx="2" style="animation-delay:-.3s"/>
+    <rect class="eq" x="718" y="22" width="5" height="22" rx="2" style="animation-delay:-.8s"/>
+    <rect class="eq" x="726" y="22" width="5" height="22" rx="2" style="animation-delay:-.2s"/>
+    <rect class="eq" x="734" y="22" width="5" height="22" rx="2" style="animation-delay:-.7s"/>
+    <rect class="eq" x="742" y="22" width="5" height="22" rx="2" style="animation-delay:-.4s"/>
+    <rect class="eq" x="750" y="22" width="5" height="22" rx="2" style="animation-delay:-.9s"/>
+  </g>
+  <rect x="60" y="13" width="718" height="38" rx="19" fill="url(#scan)"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#3a3d45" text-anchor="middle">
+    <circle cx="808" cy="32" r="11" fill="url(#chromeBtn)" stroke="#55585f"/><text x="808" y="34">_</text>
+    <circle cx="837" cy="32" r="11" fill="url(#chromeBtn)" stroke="#55585f"/><rect x="832" y="27" width="10" height="10" fill="none" stroke="#3a3d45" stroke-width="1.7"/>
+    <circle cx="866" cy="32" r="11" fill="url(#redGloss)" stroke="#5a0012"/><path d="M861.5,27.5 l9,9 m0,-9 l-9,9" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="4" y="4" width="892" height="56" rx="28" fill="url(#shine)"/>
+</svg>

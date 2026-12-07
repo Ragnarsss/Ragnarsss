@@ -14,76 +14,29 @@
 <!-- TODO: reemplazar la URL por tu perfil de LinkedIn -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 [![Barbería Royce](https://img.shields.io/badge/En%20producción-Barbería%20Royce-DC143C?style=for-the-badge&logo=vercel)](https://barber-royce.vercel.app)
+[![deotroplaneta.cl](https://img.shields.io/badge/En%20producción-deotroplaneta.cl-DC143C?style=for-the-badge&logo=vercel)](https://deotroplaneta.cl)
 
 </div>
 
-<br/>
+<img src="./assets/y2k/spectrum.svg" alt="" width="100%"/>
 
-<img src="./assets/headers/01-sobre-mi.svg" alt="01 / Sobre mí" width="100%"/>
+<img src="./assets/y2k/headers/01-sobre-mi.svg" alt="01 / Sobre mí" width="100%"/>
 
-```text
-Cristián Ignacio Zúñiga Medina
-
-▸ Full stack con TypeScript: React, Next.js, NestJS y React Native
-▸ Arquitectura de microservicios y gateways con NestJS
-▸ Backends en C# / ASP.NET Core con arquitectura hexagonal
-▸ Asistentes con RAG y LLMs: respuestas con fuente citada
-▸ Proceso de producto: historias de usuario, ADRs, tests y CI
-```
+<img src="./assets/y2k/player-card.svg" alt="Ficha de jugador de Cristián Zúñiga: clase full stack, build NestJS, React, C# y .NET y RAG, 869 contribuciones en el último año y sus logros" width="100%"/>
 
 Me gusta trabajar en todo el camino de un producto: **entender qué necesita el usuario, decidir la arquitectura, construirlo y dejarlo en producción**. He hecho proyectos para clientes reales, en prácticas profesionales y en equipos de varias personas, en web, móvil y backend.
 
 <br/>
 
-<img src="./assets/headers/02-stack.svg" alt="02 / Stack" width="100%"/>
+<img src="./assets/y2k/headers/02-stack.svg" alt="02 / Stack" width="100%"/>
 
-<div align="center">
-
-**Frontend**<br/>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1a0508?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a0508?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img alt="React" src="https://img.shields.io/badge/React-1a0508?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1a0508?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1a0508?style=for-the-badge&logo=vite&logoColor=646CFF"/>
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-1a0508?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4"/>
-<img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-1a0508?style=for-the-badge&logo=framer&logoColor=0055FF"/>
-<img alt="three.js" src="https://img.shields.io/badge/three.js-1a0508?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-
-**Móvil**<br/>
-<img alt="React Native" src="https://img.shields.io/badge/React%20Native-1a0508?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img alt="Expo" src="https://img.shields.io/badge/Expo-1a0508?style=for-the-badge&logo=expo&logoColor=white"/>
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-1a0508?style=for-the-badge&logo=firebase&logoColor=DD2C00"/>
-
-**Backend**<br/>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-1a0508?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E"/>
-<img alt="NestJS" src="https://img.shields.io/badge/NestJS-1a0508?style=for-the-badge&logo=nestjs&logoColor=E0234E"/>
-<img alt="C# · .NET" src="https://img.shields.io/badge/C%23%20·%20.NET-1a0508?style=for-the-badge&logo=dotnet&logoColor=512BD4"/>
-<img alt="Python" src="https://img.shields.io/badge/Python-1a0508?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1a0508?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-<img alt="Rust" src="https://img.shields.io/badge/Rust-1a0508?style=for-the-badge&logo=rust&logoColor=white"/>
-
-**Datos · Mensajería · IA**<br/>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1a0508?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-1a0508?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
-<img alt="Redis" src="https://img.shields.io/badge/Redis-1a0508?style=for-the-badge&logo=redis&logoColor=FF4438"/>
-<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-1a0508?style=for-the-badge&logo=rabbitmq&logoColor=FF6600"/>
-<img alt="gRPC" src="https://img.shields.io/badge/gRPC-1a0508?style=for-the-badge&logo=protocolsdotio&logoColor=244c5a"/>
-<img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-1a0508?style=for-the-badge&logo=qdrant&logoColor=DC244C"/>
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-1a0508?style=for-the-badge&logo=ollama&logoColor=white"/>
-
-**Infraestructura · Calidad**<br/>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1a0508?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-1a0508?style=for-the-badge&logo=awslambda&logoColor=FF9900"/>
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1a0508?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1a0508?style=for-the-badge&logo=githubactions&logoColor=2088FF"/>
-<img alt="Vitest" src="https://img.shields.io/badge/Vitest-1a0508?style=for-the-badge&logo=vitest&logoColor=6E9F18"/>
-<img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse-1a0508?style=for-the-badge&logo=lighthouse&logoColor=F44B21"/>
-
-</div>
+<img src="./assets/y2k/eq-stack.svg" alt="Stack como ecualizador: TypeScript, JavaScript, React, Next.js, Vite, Tailwind, React Native, Expo, Node.js, NestJS, C# y .NET, Python, FastAPI, Rust, PostgreSQL, MongoDB, Redis, RabbitMQ, Qdrant, Ollama, Docker, AWS Lambda, Vercel y GitHub Actions" width="100%"/>
 
 <br/>
 
-<img src="./assets/headers/03-proyectos.svg" alt="03 / Proyectos" width="100%"/>
+<img src="./assets/y2k/headers/03-proyectos.svg" alt="03 / Proyectos" width="100%"/>
+
+<img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
 
 ### ✂️ [Barbería Royce](https://github.com/Ragnarsss/Barberia-Royce) · en producción
 
@@ -141,7 +94,7 @@ Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM
 
 ---
 
-### 🎵 [alienskilez-web](https://github.com/Ragnarsss/alienskilez-web)
+### 🎵 [alienskilez-web](https://github.com/Ragnarsss/alienskilez-web) · en producción en [deotroplaneta.cl](https://deotroplaneta.cl)
 
 Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**.
 
@@ -216,7 +169,7 @@ flowchart LR
 
 <br/>
 
-<img src="./assets/headers/04-trayectoria.svg" alt="04 / Trayectoria" width="100%"/>
+<img src="./assets/y2k/headers/04-trayectoria.svg" alt="04 / Trayectoria" width="100%"/>
 
 <!-- TODO: confirmar fechas y roles; están estimadas a partir de la actividad en los repos -->
 
@@ -231,7 +184,7 @@ flowchart LR
 
 <br/>
 
-<img src="./assets/headers/05-como-trabajo.svg" alt="05 / Cómo trabajo" width="100%"/>
+<img src="./assets/y2k/headers/05-como-trabajo.svg" alt="05 / Cómo trabajo" width="100%"/>
 
 ```text
 01  Entender     →  historias de usuario y criterios de aceptación antes del código
@@ -245,7 +198,9 @@ También uso **agentes de IA en el flujo de desarrollo**, con skills y auditorí
 
 <br/>
 
-<img src="./assets/headers/06-actividad.svg" alt="06 / Actividad" width="100%"/>
+<img src="./assets/y2k/spectrum.svg" alt="" width="100%"/>
+
+<img src="./assets/y2k/headers/06-actividad.svg" alt="06 / Actividad" width="100%"/>
 
 <div align="center">
 
@@ -256,3 +211,7 @@ También uso **agentes de IA en el flujo de desarrollo**, con skills y auditorí
 </picture>
 
 </div>
+
+<br/>
+
+<div align="center"><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/start.svg" alt="Inicio" height="30"/></a><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/github.svg" alt="github.com/Ragnarsss" height="30"/></a><!-- TODO: URL de LinkedIn --><a href="https://www.linkedin.com/"><img src="./assets/y2k/taskbar/linkedin.svg" alt="LinkedIn" height="30"/></a><a href="https://barber-royce.vercel.app"><img src="./assets/y2k/taskbar/barberia-royce.svg" alt="barber-royce.vercel.app" height="30"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/taskbar/deotroplaneta.svg" alt="deotroplaneta.cl" height="30"/></a><img src="./assets/y2k/taskbar/tray.svg" alt="UTC-3" height="30"/></div>
