@@ -1,5 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Arquitectura de Barbería Royce: el dueño edita Google Sheets, el build en Vercel combina la hoja con el respaldo del repo y prerenderiza un HTML por ruta, y la SPA en React deriva las reservas a AgendaPro">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 658" width="1200" height="658" role="img" aria-label="Arquitectura de Barbería Royce: el dueño edita Google Sheets, el build en Vercel combina la hoja con el respaldo del repo y prerenderiza un HTML por ruta, y la SPA en React deriva las reservas a AgendaPro">
   <defs>
+    <linearGradient id="fxChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".04" stop-color="#e2e3e7"/><stop offset=".5" stop-color="#9a9da5"/><stop offset=".96" stop-color="#d4d6db"/><stop offset="1" stop-color="#6a6d75"/></linearGradient>
+    <linearGradient id="fxBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".5" stop-color="#9a9da5"/><stop offset="1" stop-color="#eeeff2"/></linearGradient>
+    <radialGradient id="fxRed" cx="40%" cy="32%" r="70%"><stop offset="0" stop-color="#ff8095"/><stop offset=".45" stop-color="#dc143c"/><stop offset="1" stop-color="#5a0012"/></radialGradient>
+    <clipPath id="fxClip"><rect x="22" y="58" width="1156" height="578" rx="20"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="1196" height="654" rx="30" fill="#1a0508"/>
+  <rect x="5" y="5" width="1190" height="648" rx="28" fill="url(#fxChrome)"/>
+  <ellipse cx="600" cy="14" rx="520" ry="4" fill="#fff" fill-opacity=".6"/>
+  <text x="44" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" font-style="italic" fill="#2a2d35" letter-spacing="2">ARQUITECTURA E INFRAESTRUCTURA</text>
+  <circle cx="1118" cy="34" r="9" fill="#55585f"/><circle cx="1118" cy="34" r="7.5" fill="url(#fxBtn)"/><path d="M1114,37 h8" stroke="#2a2d35" stroke-width="2"/>
+  <circle cx="1148" cy="34" r="9" fill="#55585f"/><circle cx="1148" cy="34" r="7.5" fill="url(#fxRed)"/><path d="M1145,31 l6,6 m0,-6 l-6,6" stroke="#fff" stroke-width="1.8"/>
+  <g clip-path="url(#fxClip)">
+  <svg x="22" y="58" width="1156" height="578" viewBox="0 30 1200 600" preserveAspectRatio="xMidYMid meet">
+<defs>
     <!-- Íconos: Simple Icons (CC0) -->
     <symbol id="i-sheets" viewBox="0 0 24 24"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></symbol>
     <symbol id="i-vite" viewBox="0 0 24 24"><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/></symbol>
@@ -41,7 +55,7 @@
       <rect y="13" width="26" height="4" fill="#1a3a8a"/>
       <animateTransform attributeName="patternTransform" type="translate" additive="sum" from="0 0" to="0 -26" dur="1.6s" repeatCount="indefinite"/>
     </pattern>
-    <clipPath id="poleClip"><rect x="1129" y="34" width="22" height="66" rx="11"/></clipPath>
+    <clipPath id="poleClip"><rect x="1129" y="48" width="22" height="66" rx="11"/></clipPath>
 
     <path id="p-owner" d="M110,232 V262"/>
     <path id="p-sheet" d="M300,299 C335,299 335,212 370,212"/>
@@ -89,8 +103,8 @@
     </style>
   </defs>
 
-  <rect x=".5" y=".5" width="1199" height="629" rx="16" fill="#0a0405" stroke="#dc143c" stroke-opacity=".35"/>
-  <rect width="1200" height="630" rx="16" fill="url(#bgGlow)"/>
+  <rect width="1200" height="630" fill="#0a0405"/>
+  <rect width="1200" height="630" fill="url(#bgGlow)"/>
 
   <!-- Vidrios -->
   <polygon class="shard" fill="url(#glass)" points="0,630 0,598 30,624"/>
@@ -98,16 +112,11 @@
   <polygon class="shard b" fill="url(#glass)" points="1060,20 1100,34 1072,60"/>
 
   <!-- Título y poste -->
-  <use href="#i-scissors" x="40" y="36" width="30" height="30" color="#ff4d6d"/>
-  <text class="sans" x="82" y="62" font-size="30" font-weight="800" letter-spacing="4" fill="#fff" filter="url(#glow)">BARBERÍA ROYCE</text>
-  <text class="mono" x="40" y="92" font-size="14" fill="#e8a0aa">sitio de captación · La Serena y Coquimbo · el dueño edita el contenido sin tocar código</text>
-  <rect x="420" y="40" width="250" height="28" rx="14" fill="#1a0508" stroke="#ff4d6d" stroke-opacity=".6"/>
-  <circle class="live" cx="438" cy="54" r="5" fill="#ff4d6d" filter="url(#glow)"/>
-  <text class="mono" x="452" y="59" font-size="13" fill="#ffd6dc">barber-royce.vercel.app</text>
-  <rect x="1129" y="34" width="22" height="66" fill="url(#pole)" clip-path="url(#poleClip)"/>
-  <rect x="1129" y="34" width="22" height="66" rx="11" fill="none" stroke="#ffd6dc" stroke-opacity=".5"/>
-  <rect x="1124" y="26" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
-  <rect x="1124" y="98" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
+  <text class="mono" x="40" y="66" font-size="15" fill="#ff8095" letter-spacing="1">▸ sitio de captación · La Serena y Coquimbo · el dueño edita el contenido sin tocar código</text>
+  <rect x="1129" y="48" width="22" height="66" fill="url(#pole)" clip-path="url(#poleClip)"/>
+  <rect x="1129" y="48" width="22" height="66" rx="11" fill="none" stroke="#ffd6dc" stroke-opacity=".5"/>
+  <rect x="1124" y="40" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
+  <rect x="1124" y="112" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
 
   <!-- Columnas -->
   <text class="mono lbl" x="40" y="140">CONTENIDO</text>
@@ -200,4 +209,7 @@
     <rect x="798.4" y="568" width="172" height="40" rx="10"/><use href="#i-chrome" x="812.4" y="578" width="20" height="20" fill="#4285F4"/><text x="842.4" y="593">e2e en Chrome</text>
     <rect x="988" y="568" width="172" height="40" rx="10"/><use href="#i-cc" x="1002" y="578" width="20" height="20" fill="#FE5196"/><text x="1032" y="593">Conv. Commits</text>
   </g>
+  </svg>
+  </g>
+  <rect x="22" y="58" width="1156" height="578" rx="20" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="2"/>
 </svg>

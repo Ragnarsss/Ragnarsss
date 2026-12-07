@@ -1,5 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 726" width="1200" height="726" role="img" aria-label="Arquitectura de Ahora Sports: v1 con web en Next.js, API gateway NestJS, RabbitMQ y cuatro microservicios con MongoDB; v2 con app móvil en Expo y un backend monolítico NestJS con PostgreSQL">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Arquitectura de Ahora Sports: v1 con web en Next.js, API gateway NestJS, RabbitMQ y cuatro microservicios con MongoDB; v2 con app móvil en Expo y un backend monolítico NestJS con PostgreSQL">
   <defs>
+    <linearGradient id="fxChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".04" stop-color="#e2e3e7"/><stop offset=".5" stop-color="#9a9da5"/><stop offset=".96" stop-color="#d4d6db"/><stop offset="1" stop-color="#6a6d75"/></linearGradient>
+    <linearGradient id="fxBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".5" stop-color="#9a9da5"/><stop offset="1" stop-color="#eeeff2"/></linearGradient>
+    <radialGradient id="fxRed" cx="40%" cy="32%" r="70%"><stop offset="0" stop-color="#ff8095"/><stop offset=".45" stop-color="#dc143c"/><stop offset="1" stop-color="#5a0012"/></radialGradient>
+    <clipPath id="fxClip"><rect x="22" y="58" width="1156" height="670" rx="20"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="1196" height="746" rx="30" fill="#1a0508"/>
+  <rect x="5" y="5" width="1190" height="740" rx="28" fill="url(#fxChrome)"/>
+  <ellipse cx="600" cy="14" rx="520" ry="4" fill="#fff" fill-opacity=".6"/>
+  <text x="44" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" font-style="italic" fill="#2a2d35" letter-spacing="2">ARQUITECTURA E INFRAESTRUCTURA</text>
+  <circle cx="1118" cy="34" r="9" fill="#55585f"/><circle cx="1118" cy="34" r="7.5" fill="url(#fxBtn)"/><path d="M1114,37 h8" stroke="#2a2d35" stroke-width="2"/>
+  <circle cx="1148" cy="34" r="9" fill="#55585f"/><circle cx="1148" cy="34" r="7.5" fill="url(#fxRed)"/><path d="M1145,31 l6,6 m0,-6 l-6,6" stroke="#fff" stroke-width="1.8"/>
+  <g clip-path="url(#fxClip)">
+  <svg x="22" y="58" width="1156" height="670" viewBox="0 30 1200 696" preserveAspectRatio="xMidYMid meet">
+<defs>
     <!-- Íconos: Simple Icons (CC0) -->
     <symbol id="i-next" viewBox="0 0 24 24"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></symbol>
     <symbol id="i-tailwind" viewBox="0 0 24 24"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></symbol>
@@ -87,8 +101,8 @@
     </style>
   </defs>
 
-  <rect x=".5" y=".5" width="1199" height="725" rx="16" fill="#0a0405" stroke="#dc143c" stroke-opacity=".35"/>
-  <rect width="1200" height="726" rx="16" fill="url(#bgGlow)"/>
+  <rect width="1200" height="726" fill="#0a0405"/>
+  <rect width="1200" height="726" fill="url(#bgGlow)"/>
 
   <!-- Vidrios -->
   <polygon class="shard" fill="url(#glass)" points="1200,0 1110,0 1186,64"/>
@@ -96,11 +110,6 @@
   <polygon class="shard b" fill="url(#glass)" points="0,726 0,688 30,720"/>
 
   <!-- Título -->
-  <use href="#i-ball" x="40" y="36" width="30" height="30" color="#ff4d6d"/>
-  <text class="sans" x="82" y="62" font-size="30" font-weight="800" letter-spacing="4" fill="#fff" filter="url(#glow)">AHORA SPORTS</text>
-  <rect x="412" y="38" width="180" height="28" rx="14" fill="#1a0508" stroke="#ff4d6d" stroke-opacity=".6"/>
-  <circle class="live" cx="430" cy="52" r="5" fill="#ff4d6d" filter="url(#glow)"/>
-  <text class="mono" x="444" y="57" font-size="13" fill="#ffd6dc">2024 – 2025</text>
 
   <!-- Cancha con una jugada -->
   <g transform="translate(940 22)">
@@ -117,7 +126,7 @@
     <path d="M40,20 L56,62 L96,28 L118,56 L152,40" fill="none" stroke="#ff4d6d" stroke-opacity=".35" stroke-dasharray="2 4"/>
     <circle class="play" r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;.22;.25;.47;.5;.72;.75;1;1" keyTimes="0;.15;.25;.4;.5;.65;.72;.85;1" calcMode="linear" path="M40,20 L56,62 L96,28 L118,56 L152,40"/></circle>
   </g>
-  <text class="mono" x="40" y="88" font-size="14" fill="#e8a0aa">plataforma de encuentros deportivos · de microservicios a monolito</text>
+  <text class="mono" x="40" y="66" font-size="15" fill="#ff8095" letter-spacing="1">▸ plataforma de encuentros deportivos · de microservicios a monolito</text>
 
   <!-- Paneles -->
   <rect x="40" y="128" width="520" height="460" rx="14" fill="none" stroke="#ff4d6d" stroke-opacity=".35" stroke-dasharray="6 5"/>
@@ -224,4 +233,7 @@
     <rect x="798.4" y="670" width="172" height="40" rx="10"/><use href="#i-pulse" x="812.4" y="680" width="20" height="20" color="#ff4d6d"/><text x="842.4" y="695">health check</text>
     <rect x="988" y="670" width="172" height="40" rx="10"/><use href="#i-docker" x="1002" y="680" width="20" height="20" fill="#2496ED"/><text x="1032" y="695">Docker</text>
   </g>
+  </svg>
+  </g>
+  <rect x="22" y="58" width="1156" height="670" rx="20" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="2"/>
 </svg>

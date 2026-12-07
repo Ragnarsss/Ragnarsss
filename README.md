@@ -11,7 +11,7 @@
 <br/>
 
 <!-- TODO: reemplazar la URL de LinkedIn por tu perfil -->
-<a href="https://github.com/Ragnarsss"><img src="./assets/y2k/buttons/github.svg" alt="GitHub: Ragnarsss" height="44"/></a><a href="https://www.linkedin.com/"><img src="./assets/y2k/buttons/linkedin.svg" alt="LinkedIn" height="44"/></a><a href="https://barber-royce.vercel.app"><img src="./assets/y2k/buttons/barberia-royce.svg" alt="Barbería Royce, en producción" height="44"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/buttons/deotroplaneta.svg" alt="deotroplaneta.cl, en producción" height="44"/></a>
+<a href="https://github.com/Ragnarsss"><img src="./assets/y2k/buttons/github.svg" alt="GitHub: Ragnarsss" height="44"/></a><a href="https://www.linkedin.com/"><img src="./assets/y2k/buttons/linkedin.svg" alt="LinkedIn" height="44"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/buttons/barberia-royce.svg" alt="Barbería Royce, en producción" height="44"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/buttons/deotroplaneta.svg" alt="deotroplaneta.cl, en producción" height="44"/></a>
 
 </div>
 
@@ -39,7 +39,7 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 <a href="https://github.com/Ragnarsss/Barberia-Royce"><img src="./assets/y2k/titles/barberia-royce.svg" alt="Barbería Royce, en producción" width="100%"/></a>
 
-Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro. En vivo: [barber-royce.vercel.app](https://barber-royce.vercel.app).
+Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro. En vivo: [barberiaroyce.cl](https://barberiaroyce.cl).
 
 <img src="./assets/arch/barberia-royce.svg" alt="Arquitectura de Barbería Royce: Google Sheets editado por el dueño, build en Vercel que prerenderiza un HTML por ruta, y SPA en React que deriva las reservas a AgendaPro" width="100%"/>
 
@@ -53,9 +53,7 @@ Asistente que responde preguntas sobre procedimientos, normas y leyes de una org
 
 <img src="./assets/arch/atlas.svg" alt="Arquitectura de Atlas: frontend React en Vercel, Caddy, backend hexagonal en ASP.NET Core con PostgreSQL, Redis, Qdrant, Ollama y Squid sobre Docker Compose, y el flujo RAG de una pregunta" width="100%"/>
 
-- **Búsqueda híbrida** en Qdrant: embeddings densos + BM25, con filtros por organización y proyecto dentro de la consulta.
-- Ingesta asíncrona con **revisión humana antes de indexar**; PostgreSQL es la fuente de verdad y el índice se reconstruye desde ahí.
-- Arquitectura hexagonal por módulos, con pruebas que verifican la dirección de las dependencias (xUnit + Testcontainers).
+<img src="./assets/roadmap/atlas.svg" alt="Roadmap de Atlas en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -65,9 +63,7 @@ Una segunda opinión sobre la itemización de una partida: el jugador consulta y
 
 <img src="./assets/arch/sob.svg" alt="Arquitectura de Segunda Opinión Build: frontend React 19 con Vite 8 y TanStack Query, backend NestJS 11 hexagonal con JWT y roles, cola BullMQ en Redis y un bucle agéntico con herramientas, recuperación desde Qdrant, checkpoint por ronda y guardrail contra alucinaciones; PostgreSQL 17, Anthropic y Gemini detrás de un puerto LLM, Voyage para embeddings, y Prometheus, Grafana y alertas a Discord" width="100%"/>
 
-- **RAG agéntico con tool use**: los proveedores (Anthropic, Gemini, Voyage) quedan detrás de puertos y se pueden cambiar sin tocar el dominio.
-- Trabajo largo y resistente: **checkpoint por cada ronda del LLM**, recuperación de jobs atascados y apagado ordenado.
-- **Observabilidad como código**: métricas en Prometheus, paneles en Grafana y alertas a Discord; CI en GitHub Actions con Testcontainers.
+<img src="./assets/roadmap/sob.svg" alt="Roadmap de Segunda Opinión Build en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -77,9 +73,7 @@ Del tema al video publicado: guion, voz, edición, miniatura y subida a YouTube,
 
 <img src="./assets/arch/historias-vikingo.svg" alt="Arquitectura de Historias del Vikingo: frontend React 19.2 con MUI 9, backend monolito modular NestJS 11 con JWT, claves BYOK y tokens OAuth cifrados, PostgreSQL 16 y Redis con BullMQ, y un pipeline de seis etapas: idea desde Reddit, guion con Claude, voz con ElevenLabs, video con ffmpeg y clips de Pexels, miniatura y publicación en YouTube" width="100%"/>
 
-- **Pipeline de seis etapas**, cada una con su máquina de estados y guardas de concurrencia (`409` si ya está en curso); el `POST` responde `202` y un worker BullMQ hace el trabajo.
-- **BYOK**: cada usuario trae sus claves (Claude, ElevenLabs, Pexels) y sus canales de YouTube; todo se guarda cifrado y no hay claves de respaldo.
-- Monolito modular con **12 ADRs**, imagen Docker multi-stage sin root y aceleración NVENC opcional.
+<img src="./assets/roadmap/historias-vikingo.svg" alt="Roadmap de Historias del Vikingo en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -89,8 +83,7 @@ Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
 <img src="./assets/arch/ahora-sports.svg" alt="Arquitectura de Ahora Sports: v1 con Next.js, gateway NestJS, RabbitMQ y cuatro microservicios con MongoDB; v2 con app Expo y backend monolítico NestJS con PostgreSQL" width="100%"/>
 
-- **v1:** cuatro microservicios NestJS (users, teams, matches, players) comunicados por **RabbitMQ** detrás de un API gateway con JWT y Swagger.
-- **v2:** evolución a un **backend monolítico** con PostgreSQL para simplificar la operación, y una app móvil con Expo.
+<img src="./assets/roadmap/ahora-sports.svg" alt="Roadmap de Ahora Sports en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -100,8 +93,7 @@ Sistema web y móvil para planificar tareas y recursos de obras viales.
 
 <img src="./assets/arch/sacyr.svg" alt="Arquitectura del proyecto Sacyr: web Next.js y app Expo hacia un API gateway NestJS, RabbitMQ y cuatro microservicios con una base PostgreSQL cada uno, sobre Docker Compose" width="100%"/>
 
-- Cuatro microservicios (usuarios, planificaciones, tareas y recursos) detrás de un API gateway, comunicados por **RabbitMQ**.
-- **Una base PostgreSQL por servicio**, todo orquestado con Docker Compose, más un proyecto de seeding de datos.
+<img src="./assets/roadmap/sacyr.svg" alt="Roadmap de Sacyr en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -111,8 +103,7 @@ Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM
 
 <img src="./assets/arch/austranet.svg" alt="Arquitectura de FundingDocAI: scraper en Python con FastAPI que descubre convocatorias de CORFO, API .NET con PostgreSQL, colas en Redis, worker de descarga y una línea que extrae texto, lo normaliza, pide un JSON a Ollama y lo valida con reintentos, hasta marcar cada documento como procesado, en revisión o fallido; ml-service de matching como prueba de concepto" width="100%"/>
 
-- Un **scraper en Python** (FastAPI + scheduler) descubre convocatorias y documentos; la API en .NET los encola y los **workers** descargan, deduplican por hash y procesan.
-- El LLM local (Ollama) extrae requisitos y bases en un JSON validado; si la confianza es baja, el documento pasa a **revisión humana**.
+<img src="./assets/roadmap/fundingdocai.svg" alt="Roadmap de FundingDocAI en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -122,7 +113,7 @@ Sitio de marketing para un productor musical: trayectoria y portafolio, conectad
 
 <img src="./assets/arch/alienskilez.svg" alt="Arquitectura de alienskilez-web: SPA en React con three.js que consume dos Lambdas de solo lectura en AWS, que leen YouTube y Spotify con claves en Secrets Manager" width="100%"/>
 
-- Los catálogos de YouTube y Spotify pasan por **funciones Lambda de solo lectura**: las API keys viven en Secrets Manager y nunca llegan al bundle.
+<img src="./assets/roadmap/alienskilez.svg" alt="Roadmap de alienskilez en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 <details>
 <summary><b>Más proyectos</b></summary>
@@ -236,4 +227,4 @@ También uso **agentes de IA en el flujo de desarrollo**, con skills y auditorí
 
 <br/>
 
-<div align="center"><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/start.svg" alt="Inicio" height="30"/></a><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/github.svg" alt="github.com/Ragnarsss" height="30"/></a><!-- TODO: URL de LinkedIn --><a href="https://www.linkedin.com/"><img src="./assets/y2k/taskbar/linkedin.svg" alt="LinkedIn" height="30"/></a><a href="https://barber-royce.vercel.app"><img src="./assets/y2k/taskbar/barberia-royce.svg" alt="barber-royce.vercel.app" height="30"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/taskbar/deotroplaneta.svg" alt="deotroplaneta.cl" height="30"/></a><img src="./assets/y2k/taskbar/tray.svg" alt="UTC-3" height="30"/></div>
+<div align="center"><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/start.svg" alt="Inicio" height="30"/></a><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/github.svg" alt="github.com/Ragnarsss" height="30"/></a><!-- TODO: URL de LinkedIn --><a href="https://www.linkedin.com/"><img src="./assets/y2k/taskbar/linkedin.svg" alt="LinkedIn" height="30"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/taskbar/barberia-royce.svg" alt="barberiaroyce.cl" height="30"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/taskbar/deotroplaneta.svg" alt="deotroplaneta.cl" height="30"/></a><img src="./assets/y2k/taskbar/tray.svg" alt="UTC-3" height="30"/></div>
