@@ -37,19 +37,17 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 <img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
 
-### ✂️ [Barbería Royce](https://github.com/Ragnarsss/Barberia-Royce) · en producción
+<a href="https://github.com/Ragnarsss/Barberia-Royce"><img src="./assets/y2k/titles/barberia-royce.svg" alt="Barbería Royce, en producción" width="100%"/></a>
 
-Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro.
+Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro. En vivo: [barber-royce.vercel.app](https://barber-royce.vercel.app).
 
 <img src="./assets/arch/barberia-royce.svg" alt="Arquitectura de Barbería Royce: Google Sheets editado por el dueño, build en Vercel que prerenderiza un HTML por ruta, y SPA en React que deriva las reservas a AgendaPro" width="100%"/>
 
-- El dueño edita el contenido desde **Google Sheets**; el sitio lo consume y guarda un respaldo en el repo.
-- **Prerender del head por ruta** y un 404 real para SEO en una SPA estática.
-- Proceso completo: backlog con tickets, historias de usuario, requisitos, **ADRs** y Definition of Done.
+<img src="./assets/roadmap/barberia-royce.svg" alt="Roadmap de Barbería Royce en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
-### 🧠 Atlas · asistente de conocimiento con RAG
+<img src="./assets/y2k/titles/atlas.svg" alt="Atlas, asistente de conocimiento con RAG, en desarrollo" width="100%"/>
 
 Asistente que responde preguntas sobre procedimientos, normas y leyes de una organización, **siempre con la fuente citada**, y verifica su cumplimiento con checklists.
 
@@ -61,7 +59,7 @@ Asistente que responde preguntas sobre procedimientos, normas y leyes de una org
 
 ---
 
-### 💎 Segunda Opinión Build · RAG agéntico para League of Legends (proyecto propio)
+<img src="./assets/y2k/titles/sob.svg" alt="Segunda Opinión Build, RAG agéntico para League of Legends, proyecto propio en desarrollo" width="100%"/>
 
 Una segunda opinión sobre la itemización de una partida: el jugador consulta y un agente responde apoyado en fuentes. Lo llevo como Product Owner y desarrollador fullstack.
 
@@ -73,7 +71,7 @@ Una segunda opinión sobre la itemización de una partida: el jugador consulta y
 
 ---
 
-### 🪓 Historias del Vikingo · videos de YouTube automatizados (SaaS self-hosted)
+<img src="./assets/y2k/titles/historias-vikingo.svg" alt="Historias del Vikingo, SaaS self-hosted de videos de YouTube automatizados, en desarrollo" width="100%"/>
 
 Del tema al video publicado: guion, voz, edición, miniatura y subida a YouTube, con las claves de cada usuario.
 
@@ -85,7 +83,7 @@ Del tema al video publicado: guion, voz, edición, miniatura y subida a YouTube,
 
 ---
 
-### ⚽ Ahora Sports · plataforma de encuentros deportivos
+<img src="./assets/y2k/titles/ahora-sports.svg" alt="Ahora Sports, plataforma de encuentros deportivos, 2024 a 2025" width="100%"/>
 
 Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
@@ -96,7 +94,7 @@ Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
 ---
 
-### 🏗️ Sacyr · gestión de obras e infraestructura (práctica profesional)
+<img src="./assets/y2k/titles/sacyr.svg" alt="Sacyr, gestión de obras viales, práctica profesional" width="100%"/>
 
 Sistema web y móvil para planificar tareas y recursos de obras viales.
 
@@ -107,7 +105,7 @@ Sistema web y móvil para planificar tareas y recursos de obras viales.
 
 ---
 
-### 🔎 Austranet · scraper de financiamiento con LLM (capstone)
+<img src="./assets/y2k/titles/fundingdocai.svg" alt="FundingDocAI, capstone con Austranet" width="100%"/>
 
 Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM local.
 
@@ -118,9 +116,9 @@ Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM
 
 ---
 
-### 🎵 [alienskilez-web](https://github.com/Ragnarsss/alienskilez-web) · en producción en [deotroplaneta.cl](https://deotroplaneta.cl)
+<a href="https://github.com/Ragnarsss/alienskilez-web"><img src="./assets/y2k/titles/alienskilez.svg" alt="alienskilez, sitio para un productor musical, en producción" width="100%"/></a>
 
-Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**.
+Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**. En vivo: [deotroplaneta.cl](https://deotroplaneta.cl).
 
 <img src="./assets/arch/alienskilez.svg" alt="Arquitectura de alienskilez-web: SPA en React con three.js que consume dos Lambdas de solo lectura en AWS, que leen YouTube y Spotify con claves en Secrets Manager" width="100%"/>
 
