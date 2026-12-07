@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Reproductor estilo Y2K con la lista de proyectos: Barbería Royce, Atlas, Ahora Sports, Sacyr, FundingDocAI y alienskilez">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Reproductor estilo Y2K con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, FundingDocAI y alienskilez">
   <defs>
     <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="470">
       <stop offset="0" stop-color="#fbfbfc"/>
@@ -95,7 +95,7 @@
   <rect x="79" y="89" width="642" height="322" rx="31" fill="url(#lcd)"/>
   <g class="flicker">
     <text class="mono dim" x="105" y="122" font-size="13" letter-spacing="2">RAGNARSSS PLAYER</text>
-    <text class="mono lcdt" x="700" y="124" font-size="22" font-weight="700" text-anchor="end" filter="url(#glow)">006  20<tspan class="blink">:</tspan>26</text>
+    <text class="mono lcdt" x="700" y="124" font-size="22" font-weight="700" text-anchor="end" filter="url(#glow)">008  20<tspan class="blink">:</tspan>26</text>
 
     <g clip-path="url(#marquee)">
       <g class="scroll mono lcdt" font-size="16" filter="url(#glow)">
@@ -107,23 +107,25 @@
 
     <!-- Pista activa -->
     <g>
-      <rect x="96" y="184" width="608" height="27" rx="5" fill="#ff3355" fill-opacity=".2" stroke="#ff3355" stroke-opacity=".6"/>
-      <path d="M104,191 l9,6.5 -9,6.5z" fill="#ff3355" filter="url(#glow)"/>
-      <animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0;0 31;0 62;0 93;0 124;0 155" dur="15s" repeatCount="indefinite"/>
+      <rect x="96" y="184" width="608" height="23" rx="5" fill="#ff3355" fill-opacity=".2" stroke="#ff3355" stroke-opacity=".6"/>
+      <path d="M104,189.5 l9,6.5 -9,6.5z" fill="#ff3355" filter="url(#glow)"/>
+      <animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0;0 24;0 48;0 72;0 96;0 120;0 144;0 168" dur="20s" repeatCount="indefinite"/>
     </g>
 
     <g class="mono row">
-      <text x="122" y="203" class="lcdt">01 Barbería Royce</text><text x="330" y="203" class="dim" font-size="13">en producción</text><text x="696" y="203" class="lcdt" text-anchor="end">2026</text>
-      <text x="122" y="234" class="lcdt">02 Atlas</text><text x="330" y="234" class="dim" font-size="13">RAG con fuente citada</text><text x="696" y="234" class="lcdt" text-anchor="end">2026</text>
-      <text x="122" y="265" class="lcdt">03 Ahora Sports</text><text x="330" y="265" class="dim" font-size="13">microservicios → monolito</text><text x="696" y="265" class="lcdt" text-anchor="end">2024–25</text>
-      <text x="122" y="296" class="lcdt">04 Sacyr</text><text x="330" y="296" class="dim" font-size="13">práctica profesional</text><text x="696" y="296" class="lcdt" text-anchor="end">2024–25</text>
-      <text x="122" y="327" class="lcdt">05 FundingDocAI</text><text x="330" y="327" class="dim" font-size="13">capstone con Austranet</text><text x="696" y="327" class="lcdt" text-anchor="end">2026</text>
-      <text x="122" y="358" class="lcdt">06 alienskilez</text><text x="330" y="358" class="dim" font-size="13">deotroplaneta.cl · en producción</text><text x="696" y="358" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="201" class="lcdt">01 Barbería Royce</text><text x="330" y="201" class="dim" font-size="13">en producción</text><text x="696" y="201" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="225" class="lcdt">02 Atlas</text><text x="330" y="225" class="dim" font-size="13">RAG con fuente citada</text><text x="696" y="225" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="249" class="lcdt">03 SOB</text><text x="330" y="249" class="dim" font-size="13">RAG agéntico · proyecto propio</text><text x="696" y="249" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="273" class="lcdt">04 Hist. del Vikingo</text><text x="330" y="273" class="dim" font-size="13">videos de YouTube automáticos</text><text x="696" y="273" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="297" class="lcdt">05 Ahora Sports</text><text x="330" y="297" class="dim" font-size="13">microservicios → monolito</text><text x="696" y="297" class="lcdt" text-anchor="end">2024–25</text>
+      <text x="122" y="321" class="lcdt">06 Sacyr</text><text x="330" y="321" class="dim" font-size="13">práctica profesional</text><text x="696" y="321" class="lcdt" text-anchor="end">2024–25</text>
+      <text x="122" y="345" class="lcdt">07 FundingDocAI</text><text x="330" y="345" class="dim" font-size="13">capstone con Austranet</text><text x="696" y="345" class="lcdt" text-anchor="end">2026</text>
+      <text x="122" y="369" class="lcdt">08 alienskilez</text><text x="330" y="369" class="dim" font-size="13">deotroplaneta.cl · en producción</text><text x="696" y="369" class="lcdt" text-anchor="end">2026</text>
     </g>
 
     <!-- Progreso -->
     <rect x="100" y="380" width="600" height="6" rx="3" fill="#3a0510"/>
-    <rect x="100" y="380" width="0" height="6" rx="3" fill="#ff3355" filter="url(#glow)"><animate attributeName="width" from="0" to="600" dur="15s" repeatCount="indefinite"/></rect>
+    <rect x="100" y="380" width="0" height="6" rx="3" fill="#ff3355" filter="url(#glow)"><animate attributeName="width" from="0" to="600" dur="20s" repeatCount="indefinite"/></rect>
     <circle cx="100" cy="383" r="7" fill="url(#chromeBtn)" stroke="#5a0012"><animate attributeName="cx" from="100" to="700" dur="15s" repeatCount="indefinite"/></circle>
   </g>
   <rect x="79" y="89" width="642" height="322" rx="31" fill="url(#scan)"/>

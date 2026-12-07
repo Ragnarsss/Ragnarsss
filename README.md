@@ -10,11 +10,8 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ragnarsss-181717?style=for-the-badge&logo=github)](https://github.com/Ragnarsss)
-<!-- TODO: reemplazar la URL por tu perfil de LinkedIn -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![Barbería Royce](https://img.shields.io/badge/En%20producción-Barbería%20Royce-DC143C?style=for-the-badge&logo=vercel)](https://barber-royce.vercel.app)
-[![deotroplaneta.cl](https://img.shields.io/badge/En%20producción-deotroplaneta.cl-DC143C?style=for-the-badge&logo=vercel)](https://deotroplaneta.cl)
+<!-- TODO: reemplazar la URL de LinkedIn por tu perfil -->
+<a href="https://github.com/Ragnarsss"><img src="./assets/y2k/buttons/github.svg" alt="GitHub: Ragnarsss" height="44"/></a><a href="https://www.linkedin.com/"><img src="./assets/y2k/buttons/linkedin.svg" alt="LinkedIn" height="44"/></a><a href="https://barber-royce.vercel.app"><img src="./assets/y2k/buttons/barberia-royce.svg" alt="Barbería Royce, en producción" height="44"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/buttons/deotroplaneta.svg" alt="deotroplaneta.cl, en producción" height="44"/></a>
 
 </div>
 
@@ -30,13 +27,15 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 <img src="./assets/y2k/headers/02-stack.svg" alt="02 / Stack" width="100%"/>
 
-<img src="./assets/y2k/eq-stack.svg" alt="Stack como ecualizador: TypeScript, JavaScript, React, Next.js, Vite, Tailwind, React Native, Expo, Node.js, NestJS, C# y .NET, Python, FastAPI, Rust, PostgreSQL, MongoDB, Redis, RabbitMQ, Qdrant, Ollama, Docker, AWS Lambda, Vercel y GitHub Actions" width="100%"/>
+<img src="./assets/y2k/stack.svg" alt="Stack, lenguajes y frameworks. Lenguajes: TypeScript, JavaScript, C#, Python, Rust. Front y móvil: React, Next.js, Vite, Tailwind CSS, React Native, Expo. Backend: Node.js, NestJS, ASP.NET Core, FastAPI, TypeORM." width="100%"/>
+
+<img src="./assets/y2k/tools.svg" alt="Tecnologías y herramientas. Datos y colas: PostgreSQL, MongoDB, Redis, RabbitMQ. IA y RAG: Qdrant, Ollama, API de Claude, Gemini. Infra y cloud: Docker, AWS, Vercel, GitHub Actions. Calidad y observabilidad: Vitest, Jest, Playwright, Prometheus, Grafana." width="100%"/>
 
 <br/>
 
 <img src="./assets/y2k/headers/03-proyectos.svg" alt="03 / Proyectos" width="100%"/>
 
-<img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
+<img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
 
 ### ✂️ [Barbería Royce](https://github.com/Ragnarsss/Barberia-Royce) · en producción
 
@@ -59,6 +58,30 @@ Asistente que responde preguntas sobre procedimientos, normas y leyes de una org
 - **Búsqueda híbrida** en Qdrant: embeddings densos + BM25, con filtros por organización y proyecto dentro de la consulta.
 - Ingesta asíncrona con **revisión humana antes de indexar**; PostgreSQL es la fuente de verdad y el índice se reconstruye desde ahí.
 - Arquitectura hexagonal por módulos, con pruebas que verifican la dirección de las dependencias (xUnit + Testcontainers).
+
+---
+
+### 💎 Segunda Opinión Build · RAG agéntico para League of Legends (proyecto propio)
+
+Una segunda opinión sobre la itemización de una partida: el jugador consulta y un agente responde apoyado en fuentes. Lo llevo como Product Owner y desarrollador fullstack.
+
+<img src="./assets/arch/sob.svg" alt="Arquitectura de Segunda Opinión Build: frontend React 19 con Vite 8 y TanStack Query, backend NestJS 11 hexagonal con JWT y roles, cola BullMQ en Redis y un bucle agéntico con herramientas, recuperación desde Qdrant, checkpoint por ronda y guardrail contra alucinaciones; PostgreSQL 17, Anthropic y Gemini detrás de un puerto LLM, Voyage para embeddings, y Prometheus, Grafana y alertas a Discord" width="100%"/>
+
+- **RAG agéntico con tool use**: los proveedores (Anthropic, Gemini, Voyage) quedan detrás de puertos y se pueden cambiar sin tocar el dominio.
+- Trabajo largo y resistente: **checkpoint por cada ronda del LLM**, recuperación de jobs atascados y apagado ordenado.
+- **Observabilidad como código**: métricas en Prometheus, paneles en Grafana y alertas a Discord; CI en GitHub Actions con Testcontainers.
+
+---
+
+### 🪓 Historias del Vikingo · videos de YouTube automatizados (SaaS self-hosted)
+
+Del tema al video publicado: guion, voz, edición, miniatura y subida a YouTube, con las claves de cada usuario.
+
+<img src="./assets/arch/historias-vikingo.svg" alt="Arquitectura de Historias del Vikingo: frontend React 19.2 con MUI 9, backend monolito modular NestJS 11 con JWT, claves BYOK y tokens OAuth cifrados, PostgreSQL 16 y Redis con BullMQ, y un pipeline de seis etapas: idea desde Reddit, guion con Claude, voz con ElevenLabs, video con ffmpeg y clips de Pexels, miniatura y publicación en YouTube" width="100%"/>
+
+- **Pipeline de seis etapas**, cada una con su máquina de estados y guardas de concurrencia (`409` si ya está en curso); el `POST` responde `202` y un worker BullMQ hace el trabajo.
+- **BYOK**: cada usuario trae sus claves (Claude, ElevenLabs, Pexels) y sus canales de YouTube; todo se guarda cifrado y no hay claves de respaldo.
+- Monolito modular con **12 ADRs**, imagen Docker multi-stage sin root y aceleración NVENC opcional.
 
 ---
 
@@ -88,9 +111,10 @@ Sistema web y móvil para planificar tareas y recursos de obras viales.
 
 Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM local.
 
-<img src="./assets/arch/austranet.svg" alt="Arquitectura de FundingDocAI: scraper de CORFO, API .NET con PostgreSQL, colas en Redis, worker de descarga y una línea que extrae texto, lo normaliza, pide un JSON a Ollama y lo valida con reintentos, hasta marcar cada documento como procesado, en revisión o fallido" width="100%"/>
+<img src="./assets/arch/austranet.svg" alt="Arquitectura de FundingDocAI: scraper en Python con FastAPI que descubre convocatorias de CORFO, API .NET con PostgreSQL, colas en Redis, worker de descarga y una línea que extrae texto, lo normaliza, pide un JSON a Ollama y lo valida con reintentos, hasta marcar cada documento como procesado, en revisión o fallido; ml-service de matching como prueba de concepto" width="100%"/>
 
-- Un scraper descubre convocatorias nuevas y un **worker** las procesa desde una cola: el LLM extrae requisitos y bases y arma un perfil estructurado de cada convocatoria.
+- Un **scraper en Python** (FastAPI + scheduler) descubre convocatorias y documentos; la API en .NET los encola y los **workers** descargan, deduplican por hash y procesan.
+- El LLM local (Ollama) extrae requisitos y bases en un JSON validado; si la confianza es baja, el documento pasa a **revisión humana**.
 
 ---
 
