@@ -33,7 +33,7 @@
   <circle cx="72" cy="60" r="29" fill="url(#redGloss)"/>
   <ellipse cx="66" cy="45" rx="15" ry="7" fill="#fff" fill-opacity=".3"/>
   <svg x="54" y="42" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5C7 2.5 3.8 6 3.8 10.2 3.8 15.3 8.3 21.5 12 21.5s8.2-6.2 8.2-11.3C20.2 6 17 2.5 12 2.5z"/><ellipse cx="8.3" cy="12" rx="2.8" ry="1.6" transform="rotate(25 8.3 12)" fill="#fff"/><ellipse cx="15.7" cy="12" rx="2.8" ry="1.6" transform="rotate(-25 15.7 12)" fill="#fff"/></svg>
-  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">TRACK 08 · PRODUCTOR MUSICAL · DEOTROPLANETA.CL</text>
+  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">PROYECTO 08 · PRODUCTOR MUSICAL · DEOTROPLANETA.CL</text>
   <text class="name" x="126" y="86" font-size="40" fill="url(#ink)" filter="url(#glow)">ALIENSKILEZ</text>
   <rect x="716" y="44" width="167" height="32" rx="16" fill="#140508" stroke="#ff4d6d" stroke-opacity=".8"/>
   <circle class="live" cx="736" cy="60" r="5" fill="#ff3355" filter="url(#glow)"/>

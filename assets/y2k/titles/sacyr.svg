@@ -28,7 +28,7 @@
   <circle cx="72" cy="60" r="29" fill="url(#redGloss)"/>
   <ellipse cx="66" cy="45" rx="15" ry="7" fill="#fff" fill-opacity=".3"/>
   <svg x="54" y="42" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4l5 16H5z"/><path d="M8.2 9h7.6M6.9 14h10.2M3 21h18"/></svg>
-  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">TRACK 06 · GESTIÓN DE OBRAS VIALES · 2024–2025</text>
+  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">PROYECTO 06 · GESTIÓN DE OBRAS VIALES · 2024–2025</text>
   <text class="name" x="126" y="86" font-size="40" fill="url(#ink)" filter="url(#glow)">SACYR</text>
   <rect x="920" y="44" width="230" height="32" rx="16" fill="#140508" stroke="#8a5560" stroke-opacity=".8"/>
   <circle cx="940" cy="60" r="5" fill="#8a5560"/>

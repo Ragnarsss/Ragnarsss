@@ -28,7 +28,7 @@
   <circle cx="72" cy="60" r="29" fill="url(#redGloss)"/>
   <ellipse cx="66" cy="45" rx="15" ry="7" fill="#fff" fill-opacity=".3"/>
   <svg x="54" y="42" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0v3H4z"/><path d="M12 7v11M4 13 1.5 6.5 6 9.5M20 13l2.5-6.5L18 9.5"/></svg>
-  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">TRACK 04 · SAAS SELF-HOSTED · 2026</text>
+  <text class="mono" x="128" y="38" font-size="13" font-weight="700" fill="#ff6b81" letter-spacing="3">PROYECTO 04 · SAAS SELF-HOSTED · 2026</text>
   <text class="name" x="126" y="81" font-size="34" fill="url(#ink)" filter="url(#glow)">HISTORIAS DEL VIKINGO</text>
   <rect x="983" y="44" width="167" height="32" rx="16" fill="#140508" stroke="#ffb020" stroke-opacity=".8"/>
   <circle class="blink" cx="1003" cy="60" r="5" fill="#ffb020" filter="url(#glow)"/>

@@ -10,8 +10,7 @@
 
 <br/>
 
-<!-- TODO: reemplazar la URL de LinkedIn por tu perfil -->
-<a href="https://github.com/Ragnarsss"><img src="./assets/y2k/buttons/github.svg" alt="GitHub: Ragnarsss" height="44"/></a><a href="https://www.linkedin.com/"><img src="./assets/y2k/buttons/linkedin.svg" alt="LinkedIn" height="44"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/buttons/barberia-royce.svg" alt="Barbería Royce, en producción" height="44"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/buttons/deotroplaneta.svg" alt="deotroplaneta.cl, en producción" height="44"/></a>
+<a href="https://github.com/Ragnarsss"><img src="./assets/y2k/buttons/github.svg" alt="GitHub: Ragnarsss" height="44"/></a><a href="https://www.linkedin.com/in/cristianignacio-zm/"><img src="./assets/y2k/buttons/linkedin.svg" alt="LinkedIn" height="44"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/buttons/barberia-royce.svg" alt="Barbería Royce, en producción" height="44"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/buttons/deotroplaneta.svg" alt="deotroplaneta.cl, en producción" height="44"/></a>
 
 </div>
 
@@ -19,7 +18,7 @@
 
 <img src="./assets/y2k/headers/01-sobre-mi.svg" alt="01 / Sobre mí" width="100%"/>
 
-<img src="./assets/y2k/player-card.svg" alt="Ficha de jugador de Cristián Zúñiga: clase full stack, build NestJS, React, C# y .NET y RAG, 869 contribuciones en el último año y sus logros" width="100%"/>
+<img src="./assets/y2k/player-card.svg" alt="Ficha de Cristián Zúñiga: ingeniero de software y Product Owner, titulado de la UCN, con NestJS, React, C# y .NET y RAG, 869 contribuciones en el último año y sus hitos" width="100%"/>
 
 Me gusta trabajar en todo el camino de un producto: **entender qué necesita el usuario, decidir la arquitectura, construirlo y dejarlo en producción**. He hecho proyectos para clientes reales, en prácticas profesionales y en equipos de varias personas, en web, móvil y backend.
 
@@ -35,7 +34,7 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 <img src="./assets/y2k/headers/03-proyectos.svg" alt="03 / Proyectos" width="100%"/>
 
-<img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
+<img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, RadarOp y alienskilez" width="100%"/>
 
 <a href="https://barberiaroyce.cl"><img src="./assets/y2k/titles/barberia-royce.svg" alt="Barbería Royce, en producción. Visitar barberiaroyce.cl" width="100%"/></a>
 
@@ -97,13 +96,13 @@ Sistema web y móvil para planificar tareas y recursos de obras viales.
 
 ---
 
-<img src="./assets/y2k/titles/fundingdocai.svg" alt="FundingDocAI, capstone con Austranet" width="100%"/>
+<img src="./assets/y2k/titles/radarop.svg" alt="RadarOp, matching con IA, capstone con Austranet" width="100%"/>
 
-Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM local.
+Plataforma que centraliza las convocatorias de financiamiento para investigación (CORFO, ANID) y calcula la afinidad de cada investigador con cada una mediante RAG. Capstone en equipo de tres con Austranet; la empresa discontinuó el producto.
 
-<img src="./assets/arch/austranet.svg" alt="Arquitectura de FundingDocAI: scraper en Python con FastAPI que descubre convocatorias de CORFO, API .NET con PostgreSQL, colas en Redis, worker de descarga y una línea que extrae texto, lo normaliza, pide un JSON a Ollama y lo valida con reintentos, hasta marcar cada documento como procesado, en revisión o fallido; ml-service de matching como prueba de concepto" width="100%"/>
+<img src="./assets/arch/radarop.svg" alt="Arquitectura de RadarOp: scraper en FastAPI que recolecta convocatorias de CORFO y ANID, API .NET 10 con PostgreSQL, frontend React 19 con JWT y refresh token, servicios en segundo plano que extraen los PDF, piden a Gemini los requisitos en JSON, generan embeddings, los indexan en Qdrant y calculan la afinidad de 1 a 100; recordatorios por correo, y operación en Azure con Key Vault, Terraform y 833 tests de backend" width="100%"/>
 
-<img src="./assets/roadmap/fundingdocai.svg" alt="Roadmap de FundingDocAI en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
+<img src="./assets/roadmap/radarop.svg" alt="Roadmap de RadarOp en seis etapas: método, diseño, construcción, calidad, despliegue y operación, con las herramientas de cada una" width="100%"/>
 
 ---
 
@@ -189,7 +188,7 @@ flowchart LR
 ```text
 2026        ▸  Atlas: asistente con RAG (C# / ASP.NET Core + React)
 2026        ▸  Barbería Royce: cliente real, en producción
-2026        ▸  Capstone con Austranet: scraper de financiamiento con LLM
+2026        ▸  Capstone con Austranet: RadarOp, matching con IA
 2025        ▸  Videoteca de enfermería: web, móvil y backend
 2024 – 2025 ▸  Práctica profesional en Sacyr: gestión de obras con microservicios
 2024 – 2025 ▸  Ahora Sports: microservicios a monolito y app móvil
@@ -227,4 +226,4 @@ También uso **agentes de IA en el flujo de desarrollo**, con skills y auditorí
 
 <br/>
 
-<div align="center"><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/start.svg" alt="Inicio" height="30"/></a><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/github.svg" alt="github.com/Ragnarsss" height="30"/></a><!-- TODO: URL de LinkedIn --><a href="https://www.linkedin.com/"><img src="./assets/y2k/taskbar/linkedin.svg" alt="LinkedIn" height="30"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/taskbar/barberia-royce.svg" alt="barberiaroyce.cl" height="30"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/taskbar/deotroplaneta.svg" alt="deotroplaneta.cl" height="30"/></a><img src="./assets/y2k/taskbar/tray.svg" alt="UTC-3" height="30"/></div>
+<div align="center"><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/start.svg" alt="Inicio" height="30"/></a><a href="https://github.com/Ragnarsss"><img src="./assets/y2k/taskbar/github.svg" alt="github.com/Ragnarsss" height="30"/></a><a href="https://www.linkedin.com/in/cristianignacio-zm/"><img src="./assets/y2k/taskbar/linkedin.svg" alt="LinkedIn" height="30"/></a><a href="https://barberiaroyce.cl"><img src="./assets/y2k/taskbar/barberia-royce.svg" alt="barberiaroyce.cl" height="30"/></a><a href="https://deotroplaneta.cl"><img src="./assets/y2k/taskbar/deotroplaneta.svg" alt="deotroplaneta.cl" height="30"/></a><img src="./assets/y2k/taskbar/tray.svg" alt="UTC-3" height="30"/></div>
