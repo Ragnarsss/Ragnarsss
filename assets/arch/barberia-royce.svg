@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Arquitectura de Barbería Royce: el dueño edita Google Sheets, el build en Vercel combina la hoja con el respaldo del repo y prerenderiza un HTML por ruta, y la SPA en React deriva las reservas a AgendaPro">
+  <defs>
+    <!-- Íconos: Simple Icons (CC0) -->
+    <symbol id="i-sheets" viewBox="0 0 24 24"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></symbol>
+    <symbol id="i-vite" viewBox="0 0 24 24"><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/></symbol>
+    <symbol id="i-ts" viewBox="0 0 24 24"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></symbol>
+    <symbol id="i-vercel" viewBox="0 0 24 24"><path d="m12 1.608 12 20.784H0Z"/></symbol>
+    <symbol id="i-react" viewBox="0 0 24 24"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol>
+    <symbol id="i-router" viewBox="0 0 24 24"><path d="M12.118 5.466a2.306 2.306 0 00-.623.08c-.278.067-.702.332-.953.583-.41.423-.49.609-.662 1.469-.08.423.41 1.43.847 1.734.45.317 1.085.502 2.065.608 1.429.16 1.84.636 1.84 2.197 0 1.377-.385 1.747-1.96 1.906-1.707.172-2.58.834-2.765 2.117-.106.781.41 1.76 1.125 2.091 1.627.768 3.15-.198 3.467-2.196.211-1.284.622-1.642 1.998-1.747 1.588-.133 2.409-.675 2.713-1.787.278-1.02-.304-2.157-1.297-2.554-.264-.106-.873-.238-1.35-.291-1.495-.16-1.879-.424-2.038-1.39-.225-1.337-.317-1.562-.794-2.09a2.174 2.174 0 00-1.613-.73zm-4.785 4.36a2.145 2.145 0 00-.497.048c-1.469.318-2.17 2.051-1.35 3.295 1.178 1.774 3.944.953 3.97-1.177.012-1.193-.98-2.143-2.123-2.166zM2.089 14.19a2.22 2.22 0 00-.427.052c-2.158.476-2.237 3.626-.106 4.182.53.145.582.145 1.111.013 1.191-.318 1.866-1.456 1.549-2.607-.278-1.02-1.144-1.664-2.127-1.64zm19.824.008c-.233.002-.477.058-.784.162-1.39.477-1.866 2.092-.98 3.336.557.794 1.96 1.058 2.82.516 1.416-.874 1.363-3.057-.093-3.746-.38-.186-.663-.271-.963-.268z"/></symbol>
+    <symbol id="i-framer" viewBox="0 0 24 24"><path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/></symbol>
+    <symbol id="i-vitest" viewBox="0 0 24 24"><path d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/></symbol>
+    <symbol id="i-eslint" viewBox="0 0 24 24"><path d="M7.257 9.132L11.816 6.5a.369.369 0 0 1 .368 0l4.559 2.632a.369.369 0 0 1 .184.32v5.263a.37.37 0 0 1-.184.319l-4.559 2.632a.369.369 0 0 1-.368 0l-4.559-2.632a.369.369 0 0 1-.184-.32V9.452a.37.37 0 0 1 .184-.32M23.852 11.53l-5.446-9.475c-.198-.343-.564-.596-.96-.596H6.555c-.396 0-.762.253-.96.596L.149 11.509a1.127 1.127 0 0 0 0 1.117l5.447 9.398c.197.342.563.517.959.517h10.893c.395 0 .76-.17.959-.512l5.446-9.413a1.069 1.069 0 0 0 0-1.086m-4.51 4.556a.4.4 0 0 1-.204.338L12.2 20.426a.395.395 0 0 1-.392 0l-6.943-4.002a.4.4 0 0 1-.205-.338V8.08c0-.14.083-.269.204-.338L11.8 3.74c.12-.07.272-.07.392 0l6.943 4.003a.4.4 0 0 1 .206.338z"/></symbol>
+    <symbol id="i-lighthouse" viewBox="0 0 24 24"><path d="M12 0l5.5 3.5v5H20v3h-2.25l2 12.5H4.25l2-12.5H4v-3h2.5V3.53zm2.94 13.25l-6.22 2.26L8 20.04l7.5-2.75zM12 3.56L9.5 5.17V8.5h5V5.15Z"/></symbol>
+    <symbol id="i-chrome" viewBox="0 0 24 24"><path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-5.344 9.257c.206.01.413.016.621.016 6.627 0 12-5.373 12-12 0-1.54-.29-3.011-.818-4.364zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728Z"/></symbol>
+    <symbol id="i-cc" viewBox="0 0 24 24"><path d="M12 0C5.382 0 0 5.382 0 12s5.382 12 12 12 12-5.382 12-12S18.618 0 12 0zm0 1.6c5.753 0 10.4 4.647 10.4 10.4S17.753 22.4 12 22.4 1.6 17.753 1.6 12 6.247 1.6 12 1.6z"/></symbol>
+    <!-- Glifos propios -->
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.9 3.8-8.4 8.5-8.4s8.5 3.5 8.5 8.4z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 2 3 6.5v11L12 22l9-4.5v-11z M3 6.5 12 11l9-4.5 M12 11v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m8.5 15 2.3 2.3 4.7-4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#dc143c" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a76" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#dc143c" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#4a000e" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Poste de barbería: franjas que suben -->
+    <pattern id="pole" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="skewY(-30)">
+      <rect width="26" height="26" fill="#f5e6e9"/>
+      <rect width="26" height="9" fill="#dc143c"/>
+      <rect y="13" width="26" height="4" fill="#1a3a8a"/>
+      <animateTransform attributeName="patternTransform" type="translate" additive="sum" from="0 0" to="0 -26" dur="1.6s" repeatCount="indefinite"/>
+    </pattern>
+    <clipPath id="poleClip"><rect x="1129" y="34" width="22" height="66" rx="11"/></clipPath>
+
+    <path id="p-owner" d="M110,232 V262"/>
+    <path id="p-sheet" d="M300,299 C335,299 335,212 370,212"/>
+    <path id="p-snap" d="M300,437 C345,437 330,250 370,250"/>
+    <path id="p-build" d="M580,264 V292"/>
+    <path id="p-deploy" d="M790,400 C830,400 820,227 860,227"/>
+    <path id="p-cdn" d="M1010,264 V292"/>
+    <path id="p-book" d="M930,382 V404"/>
+    <path id="p-ga" d="M1090,382 V404"/>
+
+    <style>
+      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .card { fill: #140609; stroke: #dc143c; stroke-opacity: .45; stroke-width: 1; }
+      .t { fill: #fff; font-size: 15px; font-weight: 700; }
+      .s { fill: #d9a0aa; font-size: 13px; }
+      .lbl { fill: #ff6b81; font-size: 12px; letter-spacing: 2px; }
+      .edge { fill: none; stroke: #dc143c; stroke-opacity: .6; stroke-width: 1.4; stroke-dasharray: 5 6; animation: flow 1.2s linear infinite; }
+      .soft { stroke: #9a7a80; stroke-opacity: .6; }
+      @keyframes flow { to { stroke-dashoffset: -22; } }
+      .pkt { fill: #ff4d6d; }
+      .chip rect { fill: #1a0508; stroke: #ff4d6d; stroke-opacity: .35; animation: stamp 10s infinite; }
+      .chip text { fill: #ffd6dc; font-size: 12px; }
+      .chip:nth-of-type(2) rect { animation-delay: .8s; }
+      .chip:nth-of-type(3) rect { animation-delay: 1.6s; }
+      .chip:nth-of-type(4) rect { animation-delay: 2.4s; }
+      .chip:nth-of-type(5) rect { animation-delay: 3.2s; }
+      .chip:nth-of-type(6) rect { animation-delay: 4s; }
+      .chip:nth-of-type(7) rect { animation-delay: 4.8s; }
+      .chip:nth-of-type(8) rect { animation-delay: 5.6s; }
+      .chip:nth-of-type(9) rect { animation-delay: 6.4s; }
+      .chip:nth-of-type(10) rect { animation-delay: 7.2s; }
+      @keyframes stamp { 0%, 12%, 100% { fill: #1a0508; stroke-opacity: .35; } 3%, 8% { fill: #4a0e1b; stroke-opacity: 1; } }
+      .live { animation: live 2s ease-in-out infinite; }
+      @keyframes live { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+      .shard { stroke: #ffb3c0; stroke-opacity: .5; stroke-width: .8; transform-box: fill-box; transform-origin: center; animation: drift 9s ease-in-out infinite; }
+      .b { animation-duration: 12s; animation-delay: -4s; }
+      @keyframes drift { 0%, 100% { transform: none; } 50% { transform: translate(2px, -3px) rotate(2deg); } }
+      .q rect { fill: #140609; stroke: #dc143c; stroke-opacity: .4; }
+      .q text { fill: #fff; font-size: 13px; font-weight: 700; }
+      @media (prefers-reduced-motion: reduce) {
+        .edge, .shard, .chip rect, .live { animation: none; }
+        .pkt { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="1199" height="629" rx="16" fill="#0a0405" stroke="#dc143c" stroke-opacity=".35"/>
+  <rect width="1200" height="630" rx="16" fill="url(#bgGlow)"/>
+
+  <!-- Vidrios -->
+  <polygon class="shard" fill="url(#glass)" points="0,630 0,598 30,624"/>
+  <polygon class="shard b" fill="url(#glass)" points="1200,630 1200,600 1172,626"/>
+  <polygon class="shard b" fill="url(#glass)" points="1060,20 1100,34 1072,60"/>
+
+  <!-- Título y poste -->
+  <use href="#i-scissors" x="40" y="36" width="30" height="30" color="#ff4d6d"/>
+  <text class="sans" x="82" y="62" font-size="30" font-weight="800" letter-spacing="4" fill="#fff" filter="url(#glow)">BARBERÍA ROYCE</text>
+  <text class="mono" x="40" y="92" font-size="14" fill="#e8a0aa">sitio de captación · La Serena y Coquimbo · el dueño edita el contenido sin tocar código</text>
+  <rect x="420" y="40" width="250" height="28" rx="14" fill="#1a0508" stroke="#ff4d6d" stroke-opacity=".6"/>
+  <circle class="live" cx="438" cy="54" r="5" fill="#ff4d6d" filter="url(#glow)"/>
+  <text class="mono" x="452" y="59" font-size="13" fill="#ffd6dc">barber-royce.vercel.app</text>
+  <rect x="1129" y="34" width="22" height="66" fill="url(#pole)" clip-path="url(#poleClip)"/>
+  <rect x="1129" y="34" width="22" height="66" rx="11" fill="none" stroke="#ffd6dc" stroke-opacity=".5"/>
+  <rect x="1124" y="26" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
+  <rect x="1124" y="98" width="32" height="10" rx="5" fill="#2a0a10" stroke="#ff8095"/>
+
+  <!-- Columnas -->
+  <text class="mono lbl" x="40" y="140">CONTENIDO</text>
+  <text class="mono lbl" x="340" y="140">BUILD EN VERCEL</text>
+  <text class="mono lbl" x="860" y="140">PRODUCCIÓN</text>
+  <rect x="340" y="152" width="480" height="378" rx="14" fill="none" stroke="#ff4d6d" stroke-opacity=".35" stroke-dasharray="6 5"/>
+
+  <!-- Aristas y pulsos (debajo de las tarjetas) -->
+  <use href="#p-owner" class="edge"/>
+  <use href="#p-sheet" class="edge"/>
+  <use href="#p-snap" class="edge soft"/>
+  <use href="#p-build" class="edge"/>
+  <use href="#p-deploy" class="edge"/>
+  <use href="#p-cdn" class="edge"/>
+  <use href="#p-book" class="edge"/>
+  <use href="#p-ga" class="edge soft"/>
+  <circle class="pkt" r="4" filter="url(#glow)"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p-sheet"/></animateMotion></circle>
+  <circle class="pkt" r="4" filter="url(#glow)"><animateMotion dur="3s" begin="1s" repeatCount="indefinite"><mpath href="#p-deploy"/></animateMotion></circle>
+
+  <!-- Contenido -->
+  <circle cx="110" cy="208" r="24" class="card"/>
+  <use href="#i-person" x="99" y="197" width="22" height="22" fill="#ffd6dc"/>
+  <text class="sans t" x="146" y="213">Dueño</text>
+
+  <rect class="card" x="40" y="262" width="260" height="74" rx="10"/>
+  <use href="#i-sheets" x="56" y="285" width="28" height="28" fill="#34A853"/>
+  <text class="sans t" x="98" y="293">Google Sheets</text>
+  <text class="sans s" x="98" y="313">negocio, sucursales y catálogo</text>
+
+  <rect class="card" x="40" y="400" width="260" height="74" rx="10"/>
+  <use href="#i-box" x="56" y="423" width="28" height="28" color="#ff8095"/>
+  <text class="sans t" x="98" y="431">Respaldo en el repo</text>
+  <text class="sans s" x="98" y="451">se usa si la hoja falla</text>
+
+  <!-- Build -->
+  <rect class="card" x="370" y="190" width="420" height="74" rx="10"/>
+  <use href="#i-vite" x="388" y="213" width="28" height="28" fill="#646CFF"/>
+  <use href="#i-ts" x="424" y="213" width="28" height="28" fill="#3178C6"/>
+  <text class="sans t" x="466" y="221">Vite 7 + plugin de contenido</text>
+  <text class="sans s" x="466" y="241">combina hoja y respaldo, y valida cada fila</text>
+
+  <rect class="card" x="370" y="292" width="420" height="216" rx="10"/>
+  <text class="sans t" x="390" y="322">Prerender del head por ruta</text>
+  <text class="sans s" x="390" y="341">un HTML con su propio head por ruta + un 404 real</text>
+  <g class="mono">
+    <g class="chip"><rect x="390" y="358" width="30" height="26" rx="6"/><text x="405" y="375" text-anchor="middle">/</text></g>
+    <g class="chip"><rect x="428" y="358" width="92" height="26" rx="6"/><text x="474" y="375" text-anchor="middle">/la-serena</text></g>
+    <g class="chip"><rect x="528" y="358" width="92" height="26" rx="6"/><text x="574" y="375" text-anchor="middle">/servicios</text></g>
+    <g class="chip"><rect x="628" y="358" width="74" height="26" rx="6"/><text x="665" y="375" text-anchor="middle">/equipo</text></g>
+    <g class="chip"><rect x="390" y="394" width="92" height="26" rx="6"/><text x="436" y="411" text-anchor="middle">/productos</text></g>
+    <g class="chip"><rect x="490" y="394" width="92" height="26" rx="6"/><text x="536" y="411" text-anchor="middle">/ubicacion</text></g>
+    <g class="chip"><rect x="590" y="394" width="86" height="26" rx="6"/><text x="633" y="411" text-anchor="middle">/nosotros</text></g>
+    <g class="chip"><rect x="390" y="430" width="170" height="26" rx="6"/><text x="475" y="447" text-anchor="middle">/preguntas-frecuentes</text></g>
+    <g class="chip"><rect x="568" y="430" width="100" height="26" rx="6"/><text x="618" y="447" text-anchor="middle">/privacidad</text></g>
+    <g class="chip"><rect x="676" y="430" width="48" height="26" rx="6"/><text x="700" y="447" text-anchor="middle" fill="#ff4d6d">404</text></g>
+  </g>
+  <text class="sans s" x="390" y="490">SEO de una web estática, sin servidor propio</text>
+
+  <!-- Producción -->
+  <rect class="card" x="860" y="190" width="300" height="74" rx="10"/>
+  <use href="#i-vercel" x="878" y="214" width="26" height="26" fill="#fff"/>
+  <text class="sans t" x="918" y="221">Vercel CDN</text>
+  <text class="sans s" x="918" y="241">cabeceras de seguridad</text>
+
+  <rect class="card" x="860" y="292" width="300" height="90" rx="10"/>
+  <use href="#i-react" x="878" y="306" width="26" height="26" fill="#61DAFB"/>
+  <use href="#i-router" x="912" y="306" width="26" height="26" fill="#CA4245"/>
+  <use href="#i-framer" x="946" y="306" width="26" height="26" fill="#fff"/>
+  <text class="sans t" x="878" y="354">SPA React 19</text>
+  <text class="sans s" x="878" y="372">Router 7 · Framer Motion · Lenis</text>
+
+  <rect class="card" x="860" y="404" width="140" height="62" rx="10"/>
+  <use href="#i-cal" x="874" y="421" width="26" height="26" color="#ffd6dc"/>
+  <text class="sans t" x="908" y="432">AgendaPro</text>
+  <text class="sans s" x="908" y="450">reservas</text>
+
+  <rect class="card" x="1020" y="404" width="140" height="62" rx="10" stroke-dasharray="4 3"/>
+  <use href="#i-chart" x="1034" y="421" width="26" height="26" color="#b89aa0"/>
+  <text class="sans t" x="1068" y="432">Analytics</text>
+  <text class="sans s" x="1068" y="450">opt-in</text>
+  <text class="sans s" x="1010" y="500" text-anchor="middle">GA solo se carga con consentimiento</text>
+
+  <!-- Calidad -->
+  <text class="mono lbl" x="40" y="556">CALIDAD EN CADA ENTREGA</text>
+  <g class="sans q">
+    <rect x="40" y="568" width="172" height="40" rx="10"/><use href="#i-ts" x="54" y="578" width="20" height="20" fill="#3178C6"/><text x="84" y="593">TypeScript strict</text>
+    <rect x="229.6" y="568" width="172" height="40" rx="10"/><use href="#i-vitest" x="243.6" y="578" width="20" height="20" fill="#6E9F18"/><text x="273.6" y="593">Vitest</text>
+    <rect x="419.2" y="568" width="172" height="40" rx="10"/><use href="#i-eslint" x="433.2" y="578" width="20" height="20" fill="#8080F2"/><text x="463.2" y="593">ESLint</text>
+    <rect x="608.8" y="568" width="172" height="40" rx="10"/><use href="#i-lighthouse" x="622.8" y="578" width="20" height="20" fill="#F44B21"/><text x="652.8" y="593">Lighthouse CI</text>
+    <rect x="798.4" y="568" width="172" height="40" rx="10"/><use href="#i-chrome" x="812.4" y="578" width="20" height="20" fill="#4285F4"/><text x="842.4" y="593">e2e en Chrome</text>
+    <rect x="988" y="568" width="172" height="40" rx="10"/><use href="#i-cc" x="1002" y="578" width="20" height="20" fill="#FE5196"/><text x="1032" y="593">Conv. Commits</text>
+  </g>
+</svg>

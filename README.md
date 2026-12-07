@@ -89,50 +89,11 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro.
 
-<p>
-<img alt="React 19" src="https://img.shields.io/badge/React%2019-1a0508?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript%20strict-1a0508?style=flat-square&logo=typescript&logoColor=3178C6"/>
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1a0508?style=flat-square&logo=vite&logoColor=646CFF"/>
-<img alt="React Router 7" src="https://img.shields.io/badge/React%20Router%207-1a0508?style=flat-square&logo=reactrouter&logoColor=CA4245"/>
-<img alt="CSS Modules" src="https://img.shields.io/badge/CSS%20Modules-1a0508?style=flat-square&logo=cssmodules&logoColor=white"/>
-<img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-1a0508?style=flat-square&logo=framer&logoColor=0055FF"/>
-<img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-1a0508?style=flat-square&logo=googlesheets&logoColor=34A853"/>
-<img alt="Vitest" src="https://img.shields.io/badge/Vitest-1a0508?style=flat-square&logo=vitest&logoColor=6E9F18"/>
-<img alt="Lighthouse CI" src="https://img.shields.io/badge/Lighthouse%20CI-1a0508?style=flat-square&logo=lighthouse&logoColor=F44B21"/>
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1a0508?style=flat-square&logo=vercel&logoColor=white"/>
-</p>
+<img src="./assets/arch/barberia-royce.svg" alt="Arquitectura de Barbería Royce: Google Sheets editado por el dueño, build en Vercel que prerenderiza un HTML por ruta, y SPA en React que deriva las reservas a AgendaPro" width="100%"/>
 
 - El dueño edita el contenido desde **Google Sheets**; el sitio lo consume y guarda un respaldo en el repo.
 - **Prerender del head por ruta** y un 404 real para SEO en una SPA estática.
 - Proceso completo: backlog con tickets, historias de usuario, requisitos, **ADRs** y Definition of Done.
-
-<details>
-<summary><b>Arquitectura</b></summary>
-
-```mermaid
-flowchart LR
-  owner(["Dueño"]) -->|edita| sheet[("Google Sheets<br/>CSV publicado")]
-  subgraph build["Build en Vercel"]
-    vite["Vite + plugin de contenido"] --> merge["Contenido final<br/>hoja + respaldo"]
-    merge --> pre["Prerender del head<br/>un HTML por ruta + 404"]
-  end
-  sheet -->|en cada build| vite
-  snap[("Respaldo en el repo")] -->|si la hoja falla| merge
-  pre --> cdn["Vercel CDN"]
-  visitor(["Visitante"]) --> cdn
-  cdn --> spa["SPA React 19<br/>React Router 7 · framer-motion · Lenis"]
-  spa -->|reservar| agenda["AgendaPro"]
-  spa -.->|opt-in, con consentimiento| analytics["Vercel Analytics / GA4"]
-
-  classDef c fill:#2a0a10,stroke:#dc143c,color:#fff
-  classDef db fill:#1a0508,stroke:#ff4d6d,color:#fff
-  classDef ext fill:#141414,stroke:#888,color:#ddd,stroke-dasharray:4 3
-  class vite,merge,pre,cdn,spa c
-  class sheet,snap db
-  class agenda,analytics ext
-```
-
-</details>
 
 ---
 
@@ -152,50 +113,10 @@ Asistente que responde preguntas sobre procedimientos, normas y leyes de una org
 
 Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
-<p>
-<img alt="NestJS" src="https://img.shields.io/badge/NestJS-1a0508?style=flat-square&logo=nestjs&logoColor=E0234E"/>
-<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-1a0508?style=flat-square&logo=rabbitmq&logoColor=FF6600"/>
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-1a0508?style=flat-square&logo=mongodb&logoColor=47A248"/>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1a0508?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-<img alt="TypeORM" src="https://img.shields.io/badge/TypeORM-1a0508?style=flat-square&logo=typeorm&logoColor=FE0803"/>
-<img alt="JWT" src="https://img.shields.io/badge/JWT-1a0508?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img alt="Swagger" src="https://img.shields.io/badge/Swagger-1a0508?style=flat-square&logo=swagger&logoColor=85EA2D"/>
-<img alt="Next.js 15" src="https://img.shields.io/badge/Next.js%2015-1a0508?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-1a0508?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
-<img alt="React Native" src="https://img.shields.io/badge/React%20Native-1a0508?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img alt="Expo" src="https://img.shields.io/badge/Expo-1a0508?style=flat-square&logo=expo&logoColor=white"/>
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-1a0508?style=flat-square&logo=firebase&logoColor=DD2C00"/>
-</p>
+<img src="./assets/arch/ahora-sports.svg" alt="Arquitectura de Ahora Sports: v1 con Next.js, gateway NestJS, RabbitMQ y cuatro microservicios con MongoDB; v2 con app Expo y backend monolítico NestJS con PostgreSQL" width="100%"/>
 
 - **v1:** cuatro microservicios NestJS (users, teams, matches, players) comunicados por **RabbitMQ** detrás de un API gateway con JWT y Swagger.
 - **v2:** evolución a un **backend monolítico** con PostgreSQL para simplificar la operación, y una app móvil con Expo.
-
-<details>
-<summary><b>Arquitectura</b></summary>
-
-```mermaid
-flowchart LR
-  subgraph v1["v1 · microservicios"]
-    web1["Web<br/>Next.js 15 · Zustand · Tailwind"] -->|REST /api/v2 · JWT| gw["API Gateway<br/>NestJS · Swagger"]
-    gw -->|RabbitMQ| users["users-ms"] & teams["teams-ms"] & matches["matches-ms"] & players["players-ms"]
-    users & teams & matches & players --> mongo[("MongoDB<br/>Mongoose")]
-  end
-  subgraph v2["v2 · monolito"]
-    mobile["App móvil<br/>Expo · React Native · Zustand"] -->|REST| mono["Backend monolítico<br/>NestJS 11 · JWT"]
-    mono --> pg[("PostgreSQL<br/>TypeORM")]
-    mono --> fb["Firebase Admin"]
-  end
-  v1 -.->|evolución| v2
-
-  classDef c fill:#2a0a10,stroke:#dc143c,color:#fff
-  classDef db fill:#1a0508,stroke:#ff4d6d,color:#fff
-  classDef ext fill:#141414,stroke:#888,color:#ddd,stroke-dasharray:4 3
-  class web1,gw,users,teams,matches,players,mobile,mono c
-  class mongo,pg db
-  class fb ext
-```
-
-</details>
 
 ---
 
@@ -289,40 +210,9 @@ flowchart LR
 
 Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**.
 
-<p>
-<img alt="React 19" src="https://img.shields.io/badge/React%2019-1a0508?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img alt="Vite 8" src="https://img.shields.io/badge/Vite%208-1a0508?style=flat-square&logo=vite&logoColor=646CFF"/>
-<img alt="three.js · R3F" src="https://img.shields.io/badge/three.js%20·%20R3F-1a0508?style=flat-square&logo=threedotjs&logoColor=white"/>
-<img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-1a0508?style=flat-square&logo=framer&logoColor=0055FF"/>
-<img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-1a0508?style=flat-square&logo=awslambda&logoColor=FF9900"/>
-<img alt="Secrets Manager" src="https://img.shields.io/badge/Secrets%20Manager-1a0508?style=flat-square&logo=awssecretsmanager&logoColor=DD344C"/>
-<img alt="YouTube Data API" src="https://img.shields.io/badge/YouTube%20Data%20API-1a0508?style=flat-square&logo=youtube&logoColor=FF0000"/>
-<img alt="Spotify Web API" src="https://img.shields.io/badge/Spotify%20Web%20API-1a0508?style=flat-square&logo=spotify&logoColor=1DB954"/>
-</p>
+<img src="./assets/arch/alienskilez.svg" alt="Arquitectura de alienskilez-web: SPA en React con three.js que consume dos Lambdas de solo lectura en AWS, que leen YouTube y Spotify con claves en Secrets Manager" width="100%"/>
 
 - Los catálogos de YouTube y Spotify pasan por **funciones Lambda de solo lectura**: las API keys viven en Secrets Manager y nunca llegan al bundle.
-
-<details>
-<summary><b>Arquitectura</b></summary>
-
-```mermaid
-flowchart LR
-  visitor(["Visitante"]) --> spa["SPA React 19 · Vite 8<br/>three.js · R3F · framer-motion"]
-  spa -->|HTTPS| lyt["Lambda<br/>youtube-catalog"]
-  spa -->|HTTPS| lsp["Lambda<br/>spotify-catalog"]
-  lyt --> yt["YouTube Data API v3"]
-  lsp --> sp["Spotify Web API"]
-  lyt & lsp --> sm[("AWS Secrets Manager")]
-
-  classDef c fill:#2a0a10,stroke:#dc143c,color:#fff
-  classDef db fill:#1a0508,stroke:#ff4d6d,color:#fff
-  classDef ext fill:#141414,stroke:#888,color:#ddd,stroke-dasharray:4 3
-  class spa,lyt,lsp c
-  class sm db
-  class yt,sp ext
-```
-
-</details>
 
 <details>
 <summary><b>Más proyectos</b></summary>
