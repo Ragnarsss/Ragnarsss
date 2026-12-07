@@ -37,9 +37,9 @@ Me gusta trabajar en todo el camino de un producto: **entender qué necesita el 
 
 <img src="./assets/y2k/now-playing.svg" alt="Reproductor con la lista de proyectos: Barbería Royce, Atlas, Segunda Opinión Build, Historias del Vikingo, Ahora Sports, Sacyr, FundingDocAI y alienskilez" width="100%"/>
 
-<a href="https://github.com/Ragnarsss/Barberia-Royce"><img src="./assets/y2k/titles/barberia-royce.svg" alt="Barbería Royce, en producción" width="100%"/></a>
+<a href="https://barberiaroyce.cl"><img src="./assets/y2k/titles/barberia-royce.svg" alt="Barbería Royce, en producción. Visitar barberiaroyce.cl" width="100%"/></a>
 
-Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro. En vivo: [barberiaroyce.cl](https://barberiaroyce.cl).
+Sitio de captación para una barbería con dos sucursales: servicios, equipo, productos y reservas derivadas a AgendaPro. Código en [GitHub](https://github.com/Ragnarsss/Barberia-Royce).
 
 <img src="./assets/arch/barberia-royce.svg" alt="Arquitectura de Barbería Royce: Google Sheets editado por el dueño, build en Vercel que prerenderiza un HTML por ruta, y SPA en React que deriva las reservas a AgendaPro" width="100%"/>
 
@@ -107,9 +107,9 @@ Recolección y análisis de bases legales de fondos públicos (CORFO) con un LLM
 
 ---
 
-<a href="https://github.com/Ragnarsss/alienskilez-web"><img src="./assets/y2k/titles/alienskilez.svg" alt="alienskilez, sitio para un productor musical, en producción" width="100%"/></a>
+<a href="https://deotroplaneta.cl"><img src="./assets/y2k/titles/alienskilez.svg" alt="alienskilez, en producción. Visitar deotroplaneta.cl" width="100%"/></a>
 
-Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**. En vivo: [deotroplaneta.cl](https://deotroplaneta.cl).
+Sitio de marketing para un productor musical: trayectoria y portafolio, conectado a **YouTube y Spotify**. Código en [GitHub](https://github.com/Ragnarsss/alienskilez-web).
 
 <img src="./assets/arch/alienskilez.svg" alt="Arquitectura de alienskilez-web: SPA en React con three.js que consume dos Lambdas de solo lectura en AWS, que leen YouTube y Spotify con claves en Secrets Manager" width="100%"/>
 
