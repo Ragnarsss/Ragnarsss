@@ -122,7 +122,7 @@ Plataforma para organizar equipos, jugadores y partidos, con web y app móvil.
 
 ### 🏗️ Sacyr · gestión de obras e infraestructura (práctica profesional)
 
-Sistema web y móvil para planificar tareas, recursos y costos de proyectos de infraestructura.
+Sistema web y móvil para planificar tareas y recursos de obras viales.
 
 <img src="./assets/arch/sacyr.svg" alt="Arquitectura del proyecto Sacyr: web Next.js y app Expo hacia un API gateway NestJS, RabbitMQ y cuatro microservicios con una base PostgreSQL cada uno, sobre Docker Compose" width="100%"/>
 
