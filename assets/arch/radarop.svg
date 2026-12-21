@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" width="1200" height="572" role="img" aria-label="Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React, que fue mi parte, permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas, y 10 investigadores le dieron 4,5 de 5.">
-  <title>Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React, que fue mi parte, permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas, y 10 investigadores le dieron 4,5 de 5.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" width="1200" height="572" role="img" aria-label="Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas, y 10 investigadores le dieron 4,5 de 5.">
+  <title>Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas, y 10 investigadores le dieron 4,5 de 5.</title>
   <defs>
     <linearGradient id="fxChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".04" stop-color="#e2e3e7"/><stop offset=".5" stop-color="#9a9da5"/><stop offset=".96" stop-color="#d4d6db"/><stop offset="1" stop-color="#6a6d75"/></linearGradient>
     <linearGradient id="fxBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".5" stop-color="#9a9da5"/><stop offset="1" stop-color="#eeeff2"/></linearGradient>
@@ -48,11 +48,10 @@
   </g>
   <path d="M880 262 H904" stroke="#ff4d6d" stroke-width="3"/><path d="M900 254 L912 262 L900 270" fill="none" stroke="#ff4d6d" stroke-width="3" stroke-linejoin="round"/>
   <g>
-    <rect x="918" y="128" width="252" height="268" rx="18" fill="#24040b" stroke="#ff3355" stroke-opacity=".9" stroke-width="2.5"/>
+    <rect x="918" y="128" width="252" height="268" rx="18" fill="#24040b" stroke="#ff3355" stroke-opacity=".45" stroke-width="1.5"/>
     <circle cx="964" cy="178" r="27" fill="url(#fxRed)"/>
     <path d="M3 4h18v12H3zM8 20h8M12 16v4" transform="translate(947,161) scale(1.4167)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="1042" y="162" width="110" height="32" rx="16" fill="#dc143c"/>
-    <text x="1097" y="185" text-anchor="middle" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="18" font-weight="700" fill="#fff">MI PARTE</text>
+    <text x="1148" y="186" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="22" font-weight="700" fill="#ff6b81">04</text>
     <text x="940" y="252" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">Web en React</text>
     <text x="940" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#f0b8c1">El investigador</text>
     <text x="940" y="316" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#f0b8c1">busca, filtra y</text>
@@ -62,5 +61,5 @@
   <rect x="30" y="416" width="1140" height="122" rx="14" fill="#2a0610" stroke="#ff3355" stroke-opacity=".5"/>
   <text x="54" y="452" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="20" font-weight="700" fill="#ff6b81" letter-spacing="2">RESULTADO</text>
   <text x="54" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Analizar una base pasó de días a 2 horas, y 10 investigadores le dieron 4,5 de 5.</text>
-  <text x="54" y="520" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="19" fill="#d99aa5">API .NET 10 · PostgreSQL · Qdrant · Gemini · React 19 · Azure con Key Vault</text>
+  <text x="54" y="520" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="19" fill="#d99aa5">Mi parte: producto, frontend y backend · API .NET 10 · Qdrant · Gemini · React 19 · Azure</text>
 </svg>

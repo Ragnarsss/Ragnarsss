@@ -48,9 +48,9 @@ Sitio de captación para una barbería con dos sucursales. **El dueño cambia se
 
 <img src="./assets/y2k/titles/radarop.svg" alt="RadarOp, matching con IA, capstone con Austranet" width="100%"/>
 
-Plataforma que reúne unas 100 convocatorias de financiamiento de CORFO y ANID y las ordena según el perfil de cada investigador. **El tiempo de búsqueda bajó 97 % y el de análisis de bases técnicas, 99 %**; 10 investigadores la probaron y le pusieron 4,5 de 5. Capstone en equipo de tres con Austranet: mi parte fue el producto y el frontend. La empresa discontinuó el producto.
+Plataforma que reúne unas 100 convocatorias de financiamiento de CORFO y ANID y las ordena según el perfil de cada investigador. **El tiempo de búsqueda bajó 97 % y el de análisis de bases técnicas, 99 %**; 10 investigadores la probaron y le pusieron 4,5 de 5. Capstone en equipo de tres con Austranet: mi parte fue el producto, el frontend y el backend. La empresa discontinuó el producto.
 
-<img src="./assets/arch/radarop.svg" alt="Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React, que fue mi parte, permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas." width="100%"/>
+<img src="./assets/arch/radarop.svg" alt="Arquitectura de RadarOp: un recolector reúne unas 100 convocatorias de CORFO y ANID; Gemini lee cada base técnica y extrae sus requisitos; Qdrant puntúa de 1 a 100 cada convocatoria para cada perfil; y la web en React permite buscar, filtrar y seguir postulaciones. Analizar una base pasó de días a 2 horas." width="100%"/>
 
 ---
 
