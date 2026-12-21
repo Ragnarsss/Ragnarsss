@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Logros: más 70 % de reservas en alienskilez; menos 90 % de tiempo en reportes en Sacyr; menos 97 % de tiempo de búsqueda en RadarOp; y 4,5 de 5 de satisfacción de usuarios en RadarOp.">
+  <title>Logros: más 70 % de reservas en alienskilez; menos 90 % de tiempo en reportes en Sacyr; menos 97 % de tiempo de búsqueda en RadarOp; y 4,5 de 5 de satisfacción de usuarios en RadarOp.</title>
+  <defs>
+    <linearGradient id="fxChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".04" stop-color="#e2e3e7"/><stop offset=".5" stop-color="#9a9da5"/><stop offset=".96" stop-color="#d4d6db"/><stop offset="1" stop-color="#6a6d75"/></linearGradient>
+    <linearGradient id="fxBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".5" stop-color="#9a9da5"/><stop offset="1" stop-color="#eeeff2"/></linearGradient>
+    <radialGradient id="fxRed" cx="40%" cy="32%" r="70%"><stop offset="0" stop-color="#ff8095"/><stop offset=".45" stop-color="#dc143c"/><stop offset="1" stop-color="#5a0012"/></radialGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feFlood flood-color="#dc143c" flood-opacity=".7"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="1196" height="466" rx="30" fill="#1a0508"/>
+  <rect x="5" y="5" width="1190" height="460" rx="28" fill="url(#fxChrome)"/>
+  <ellipse cx="600" cy="14" rx="520" ry="4" fill="#fff" fill-opacity=".6"/>
+  <text x="44" y="41" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="800" font-style="italic" fill="#2a2d35" letter-spacing="2">LOGROS · LO QUE GANÓ CADA PROYECTO</text>
+  <circle cx="1118" cy="34" r="9" fill="#55585f"/><circle cx="1118" cy="34" r="7.5" fill="url(#fxBtn)"/><path d="M1114,37 h8" stroke="#2a2d35" stroke-width="2"/>
+  <circle cx="1148" cy="34" r="9" fill="#55585f"/><circle cx="1148" cy="34" r="7.5" fill="url(#fxRed)"/><path d="M1145,31 l6,6 m0,-6 l-6,6" stroke="#fff" stroke-width="1.8"/>
+  <rect x="22" y="58" width="1156" height="390" rx="20" fill="#120205" stroke="#ff3355" stroke-opacity=".25"/>
+  <rect x="38" y="74" width="554" height="178" rx="16" fill="#24040b" stroke="#ff3355" stroke-opacity=".45"/>
+  <text x="74" y="186" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="76" font-weight="700" fill="#ffe3e8" filter="url(#glow)">+70 %</text>
+  <text x="316" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">reservas</text>
+  <text x="316" y="196" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#ff6b81">alienskilez</text>
+  <rect x="608" y="74" width="554" height="178" rx="16" fill="#24040b" stroke="#ff3355" stroke-opacity=".45"/>
+  <text x="644" y="186" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="76" font-weight="700" fill="#ffe3e8" filter="url(#glow)">−90 %</text>
+  <text x="886" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">tiempo</text>
+  <text x="886" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">en reportes</text>
+  <text x="886" y="226" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#ff6b81">Sacyr</text>
+  <rect x="38" y="266" width="554" height="178" rx="16" fill="#24040b" stroke="#ff3355" stroke-opacity=".45"/>
+  <text x="74" y="378" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="76" font-weight="700" fill="#ffe3e8" filter="url(#glow)">−97 %</text>
+  <text x="316" y="346" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">tiempo</text>
+  <text x="316" y="382" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">de búsqueda</text>
+  <text x="316" y="418" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#ff6b81">RadarOp</text>
+  <rect x="608" y="266" width="554" height="178" rx="16" fill="#24040b" stroke="#ff3355" stroke-opacity=".45"/>
+  <text x="644" y="378" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="76" font-weight="700" fill="#ffe3e8" filter="url(#glow)">4,5/5</text>
+  <text x="886" y="346" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">satisfacción</text>
+  <text x="886" y="382" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f0b8c1">de usuarios</text>
+  <text x="886" y="418" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#ff6b81">RadarOp</text>
+</svg>
